@@ -1,5 +1,5 @@
 # Tailscale quickstart
-JELOS now supports Tailscale. Tailscale is a VPN service that makes the devices and applications you own accessible anywhere in the world, securely and effortlessly. It enables encrypted point-to-point connections using the open source [WireGuard](https://www.wireguard.com/) protocol, which means only devices on your private network can communicate with each other.
+UnofficialOS supports Tailscale. Tailscale is a VPN service that makes the devices and applications you own accessible anywhere in the world, securely and effortlessly. It enables encrypted point-to-point connections using the open source [WireGuard](https://www.wireguard.com/) protocol, which means only devices on your private network can communicate with each other.
 
 ## Step 1: Sign up for Tailscale account
 [Sign up for a Tailscale account](https://login.tailscale.com/start).
@@ -16,7 +16,7 @@ Tailscale works seamlessly with Linux, Windows, macOS, Raspberry Pi, Android, Sy
 
 ## Step 3: Add your device to your network
 
-JELOS Emulation Station has customized UI with Tailscale support.
+UnofficialOS Emulation Station has customized UI with Tailscale support.
 
 - Press "start" button to go into Emulation Station Main Menu.
 - Select Network Settings submenu.
