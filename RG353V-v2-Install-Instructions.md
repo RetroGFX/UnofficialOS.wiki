@@ -1,5 +1,3 @@
-# RG353V v2 Install Instructions
-
 Temporary steps to get UnofficialOS working on the Anbernic RG353V ver.2 (New Screen)
 
 ## Fresh Install
