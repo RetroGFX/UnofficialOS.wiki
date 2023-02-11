@@ -16,4 +16,4 @@ Temporary steps to get UnofficialOS working on the Anbernic RG353V ver.2 (New Sc
     This will safely shut the device down without risking SD corruption. 
 4. Refer to steps 2 thru 4 in the Fresh Install instructions above to finish the setup.
 
-We are working on something smoother, but for now, this will work to use UnofficialOS on the RG 353V v2 units. Both DTB files for v1 and v2 are linked in case the original (v1) is needed to revert.
+We are working on something smoother, but for now, this will work to use UnofficialOS on the RG 353V v2 units. Both DTB files for v1 and v2 are linked in case the original (v1) is needed to revert.If for whatever reason your screen stops working, repeating the steps should fix the issue.
