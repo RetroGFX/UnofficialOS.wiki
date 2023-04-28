@@ -3,7 +3,7 @@ Temporary steps to get UnofficialOS working on the Anbernic RG351V ver.2 (New Sc
 ## Fresh Install
 
 1. Flash the RG351V image with your favorite image writing tool (Balena Etcher, Raspberry Pi Imager, Win32 Disk Imager, dd etc.)
-2. Go into the partition with the extlinux folder and the DTB files. Copy the [ver 2 DTB file](https://drive.google.com/drive/folders/1kjiOGmhUlz_MwTfqiTZWPfirVvr11Uoq?usp=sharing), and **replace** the existing rk3326-rg351v-linux.dtb on the SD card with the new one. MAKE SURE this does not end with the ver2 extension, but with dtb.
+2. Go into the partition with the extlinux folder and the DTB files. Copy the [ver 2 DTB file](https://drive.google.com/drive/folders/1kHrVOAlIDt1I9Lkjzp-6Ptigcq2E55OT), and **replace** the existing rk3326-rg351v-linux.dtb on the SD card with the new one. MAKE SURE this does not end with the ver2 extension, but with dtb.
 3. Go into the extlinux folder, and edit the extlinux.conf file with your text editor of choice to make sure it points at the new DTB.
 4. Insert the SD card into the 351V, and boot normally. The screen should function as normal. 
 
