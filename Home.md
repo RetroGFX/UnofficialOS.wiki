@@ -33,7 +33,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |Hardkernel|Odroid Go Super|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Hardkernel|Odroid Go Ultra|Amlogic S922X / Mali G52 M6 (ARMv8-A)|Mainline Linux|Mali|Weston + EmulationStation|
 |Hardkernel|Odroid N2/N2+/N2L|Amlogic S922X / Mali G52 M6 (ARMv8-A)|Mainline Linux|Mali|Weston + EmulationStation|
-|Indiedroid|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
+|Indiedroid|Nova|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
 |Orange Pi|Orange Pi 5|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
 |Magicx|XU10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Powkiddy|RGB10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
