@@ -624,9 +624,9 @@
 ```ecwolf```</td><td>[.ecwolf](https://github.com/RetroGFX/UnofficialOS/wiki/UnofficialOS-Game-Engines-and-Associated-Launch-Files#ecwolf-files)</td><td><a href="http://maniacsvault.net/ecwolf/wiki/Game_data">Game data</a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/christianhaitian/PortMaster/blob/main/README.md">Port Master</a></td><td>Ports</td><td><a href="https://github.com/christianhaitian/PortMaster/wiki">various</a></td><td>
+    <td><a href="https://portmaster.games/">PortMaster</a></td><td>Ports</td><td><a href="https://portmaster.games/games.html">various</a></td><td>
     
-```ports```</td><td>.sh</td><td><a href="https://github.com/christianhaitian/PortMaster/wiki">various</a></td>
+```ports```</td><td>.sh</td><td><a href="https://portmaster.games/games.html">various</a></td>
   </tr>
 </table>
 
