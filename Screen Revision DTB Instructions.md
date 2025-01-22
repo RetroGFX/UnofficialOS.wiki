@@ -25,5 +25,5 @@ UnofficialOS DTB files can be found [here](https://mega.nz/folder/whtxibDZ#0xu7j
 
 ### Game Console R3XS Repos
 
-DTB files for the R35X and R36X units can be found [here](https://github.com/tech4bot/r35s) and [here](https://github.com/AeolusUX/R36S-DTB)
+DTB files for the R35S and R36S units can be found [here](https://github.com/tech4bot/r35s) and [here](https://github.com/AeolusUX/R36S-DTB)
 
