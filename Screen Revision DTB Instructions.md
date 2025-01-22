@@ -21,7 +21,7 @@ We are working on getting all screen revisions added for the units that need the
 
 ### UnofficialOS DTB Downloads
 
-UnofficialOS DTB files can be found [here](https://mega.nz/folder/whtxibDZ#0xu7jMi-kVz00leIegcnPA) and [here](https://drive.google.com/drive/folders/1kHrVOAlIDt1I9Lkjzp-6Ptigcq2E55OT?usp=drive_link)
+UnofficialOS DTB files can be found [here](https://mega.nz/folder/whtxibDZ#0xu7jMi-kVz00leIegcnPA/folder/401nwI4a) and [here](https://drive.google.com/drive/folders/1kHrVOAlIDt1I9Lkjzp-6Ptigcq2E55OT?usp=drive_link)
 
 ### Game Console R3XS Repos
 
