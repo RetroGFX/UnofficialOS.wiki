@@ -6,19 +6,43 @@ UnofficialOS (uOS) is a community developed Linux distribution for handheld gami
 UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.  
 | Manufacturer | Device | CPU / Architecture | Kernel | GL driver | Interface |
 |--|--|--|--|--|--|
+|Anbernic|RG351MP|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Anbernic|RG351M|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Anbernic|RG351P|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Anbernic|RG351V|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Anbernic|RG353M|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Anbernic|RG353P/PS|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Anbernic|RG353V/VS|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Anbernic|RG503|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Anbernic|RG552|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
-||RG552|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
-||RG503|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG353P|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG353M|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG353V|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
-||RG351P|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351M|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351V|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-||RG351MP|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
-|Powkiddy|RGB20S|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AOKZOE|A1 Pro|AMD 7840u (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
 |AYANEO|Air / Air Pro|Amd Ryzen 5 5560U / AMD Ryzen 7 5825U (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
+|AYANEO|Air Plus|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|AYANEO|AYANEO 2|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|AYANEO|AYANEO 2S|Amd Ryzen 7 7840U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|Ayn|Loki Max|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|Ayn|Loki Zero|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|Gameforce|Ace|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
+|Game Console|R33S|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Game Console|R35S/R36S|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|GPD|Win 4|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|GPD|Win Max 2 (2022)|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|Hardkernel|Odroid Go Advance|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Hardkernel|Odroid Go Super|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Hardkernel|Odroid Go Ultra|Amlogic S922X / Mali G52 M6 (ARMv8-A)|Mainline Linux|Mali|Weston + EmulationStation|
+|Hardkernel|Odroid N2/N2+/N2L|Amlogic S922X / Mali G52 M6 (ARMv8-A)|Mainline Linux|Mali|Weston + EmulationStation|
+|Indiedroid|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
+|Orange Pi|Orange Pi 5|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
+|Magicx|XU10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Powkiddy|RGB10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Powkiddy|RGB10 Max 3|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Powkiddy|RGB10 Max 3 Pro|Amlogic A311D / Mali G52 M4 (ARMv8-A)|Mainline Linux|Mali|KMS/DRM + EmulationStation|
+|Powkiddy|RGB20S|Rockchip RK3326 (ARM)|Rockchip BSP 4.4|Mali|KMS/DRM + EmulationStation|
+|Powkiddy|RGB30|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Powkiddy|RK2023|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Powkiddy|X55|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 
 > <sup>1</sup> While not technically supported, UnofficialOS is known to work well on a variety of generic x86_64 devices.
 
