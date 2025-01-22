@@ -42,6 +42,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |Powkiddy|RGB20S|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Powkiddy|RGB30|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 |Powkiddy|RK2023|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|powkiddy|V10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Powkiddy|X55|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 
 > <sup>1</sup> While not technically supported, UnofficialOS is known to work well on a variety of generic x86_64 devices.
