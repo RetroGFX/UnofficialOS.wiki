@@ -34,7 +34,6 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |Hardkernel|Odroid Go Ultra|Amlogic S922X / Mali G52 M6 (ARMv8-A)|Mainline Linux|Mali|Weston + EmulationStation|
 |Hardkernel|Odroid N2/N2+/N2L|Amlogic S922X / Mali G52 M6 (ARMv8-A)|Mainline Linux|Mali|Weston + EmulationStation|
 |Indiedroid|Nova|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
-|Magicx|XU10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Orange Pi|Orange Pi 5|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
 |Powkiddy|RGB10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Powkiddy|RGB10 Max 3|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
@@ -44,6 +43,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |Powkiddy|RK2023|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 |Powkiddy|V10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Powkiddy|X55|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
+|Powkiddy|XU10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 
 > <sup>1</sup> While not technically supported, UnofficialOS is known to work well on a variety of generic x86_64 devices including gaming PCs, mini PCs, and laptop computers.
 
