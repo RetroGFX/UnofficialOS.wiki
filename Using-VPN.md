@@ -42,6 +42,8 @@ Add more machines to your network by repeating step 2, or 3, or by  [inviting ot
 ## Links
 * Tailscale homepage [link](https://tailscale.com/)
 
+##
+
 # WireGuard
 As game streaming becomes more popular, it enables AAA games, streamed over the internet from your home computer, to be played on your console while traveling.
 
