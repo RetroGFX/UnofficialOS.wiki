@@ -45,7 +45,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |Powkiddy|V10|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Powkiddy|X55|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 
-> <sup>1</sup> While not technically supported, UnofficialOS is known to work well on a variety of generic x86_64 devices.
+> <sup>1</sup> While not technically supported, UnofficialOS is known to work well on a variety of generic x86_64 devices including gaming PCs, mini PCs, and laptop computers.
 
 ## Licenses
 UnofficialOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.
