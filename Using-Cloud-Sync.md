@@ -4,40 +4,40 @@ UnofficialOS supports mounting cloud volumes, and backing up and restoring save 
 ## Syncthing
 
 Syncthing is a tool that lets you synchronize the contents of folders across multiple devices. It is different from cloud storage in that devices are updated directly with the latest changes from their peer(s) whenever they are online at the same time.
-Some things you can use it for with ROCKNIX:
+Some things you can use it for with UnofficialOS:
 
-* Keep your game library synchronized between your computer and ROCKNIX device(s),
+* Keep your game library synchronized between your computer and UnofficialOS device(s),
 * Keep all your handhelds synchronized (including those that run Android),
 * Copy savegames as they are created and seamlessly continue playing on another device,
 * Keep a copy of your configuration files for easier editing.
 
 ### Setup
 
-#### Setup on ROCKNIX
+#### Setup on UnofficialOS
 * Make sure you are connected to a WiFi network before continuing.
 * Go to "Network Settings" and set "Enable Syncthing" to "on". Make a note of your device's IP address, as well as the root password in the System Settings menu.
-* On a computer or mobile device in the same network, open a browser and point it to "http://a.b.c.d:8384" where "a.b.c.d" is the IP address of your ROCKNIX device.
+* On a computer or mobile device in the same network, open a browser and point it to "http://a.b.c.d:8384" where "a.b.c.d" is the IP address of your UnofficialOS device.
 * When prompted for a user name and password, enter "root" as user and the password you noted earlier.
-* You should now be directed to a configuration page running on your ROCKNIX device - we'll come back to this shortly.
+* You should now be directed to a configuration page running on your UnofficialOS device - we'll come back to this shortly.
 
 #### Setup on Peer(s)
 
-Install Syncthing on the device or computer that you want to synchronize with your ROCKNIX device. If your other device also runs ROCKNIX, simply repeat the above steps. Otherwise go to https://syncthing.net to download Syncthing for your platform. You may also find it in your Linux distribution's package manager, the Android Play Store, etc. Generally it is not required to install the same version of Syncthing on all devices. You can synchronize a folder across any number of peers.
+Install Syncthing on the device or computer that you want to synchronize with your UnofficialOS device. If your other device also runs UnofficialOS, simply repeat the above steps. Otherwise go to https://syncthing.net to download Syncthing for your platform. You may also find it in your Linux distribution's package manager, the Android Play Store, etc. Generally it is not required to install the same version of Syncthing on all devices. You can synchronize a folder across any number of peers.
 
 #### Connecting Folders
 
-1. Go to the web interface of your ROCKNIX device (see above). Don't worry about notices about upgrading or the file system being read-only, nothing you can do.
-(Note: You can also go to the web interface of any of the peers, it'll work the same - but for this documentation it is assumed that you're on a ROCKNIX device.)
-2. Under "Remote Devices", click "Add Remote Device". Enter the Device ID of the peer you want to synchronize with. If the remote is in the same network as your ROCKNIX device the ID will be shown automatically. Otherwise, you'll find it in the remote's web interface by clicking "Actions" at the top and then "Show ID". Give the device a name if you like.
+1. Go to the web interface of your UnofficialOS device (see above). Don't worry about notices about upgrading or the file system being read-only, nothing you can do.
+(Note: You can also go to the web interface of any of the peers, it'll work the same - but for this documentation it is assumed that you're on a UnofficialOS device.)
+2. Under "Remote Devices", click "Add Remote Device". Enter the Device ID of the peer you want to synchronize with. If the remote is in the same network as your UnofficialOS device the ID will be shown automatically. Otherwise, you'll find it in the remote's web interface by clicking "Actions" at the top and then "Show ID". Give the device a name if you like.
 3. In the "Folders" section, click "Add Folder". In the popup window that opens, set a label and specify the path on the device (e.g. /storage/roms). This is the folder you will be sharing with other peers.
 4. In the same popup window, go to the "Sharing" tab and select the remote device you just set up. Optionally, go to the "Ignore Patterns" tab and configure those. Click "Save" to close the window.
 5. On the remote's interface you should receive a popup that a new device wants to connect. Click "Add Device" and then "Save" to accept. It should now show up under "Remote Devices".
-6. Still on the remote, you should receive a new popup saying that the ROCKNIX device wants to share a folder. Click "Add", then in the popup window, specify the path to an empty local folder to store the synchronized contents. Click "Save".
-7. The folder should now be copied from the ROCKNIX device to the remote.
+6. Still on the remote, you should receive a new popup saying that the UnofficialOS device wants to share a folder. Click "Add", then in the popup window, specify the path to an empty local folder to store the synchronized contents. Click "Save".
+7. The folder should now be copied from the UnofficialOS device to the remote.
 
 #### Adding more Peers
 
-* To share the folder with more peers, first follow step 2 on your ROCKNIX device to add another remote.
+* To share the folder with more peers, first follow step 2 on your UnofficialOS device to add another remote.
 * Find the folder you want to add another peer to and click "Edit".
 * In the popup window, go to the "Sharing" tab. The new remote should appear as an option. Select it and then click "Save".
 * Follow steps 5 and 6 on the new remote to connect the folder.
