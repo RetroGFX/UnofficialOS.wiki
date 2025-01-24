@@ -70,8 +70,6 @@ to load Heretic with additional patches and mods.
 
 ## Pico-8
 
-## Instructions
-
 ### Option 1: Running Pico-8 through the native engine
 
 Pico-8 games are best played with the default emulator as it supports all native features without any limitations.  You need to purchase it from [Lexaloffle](https://www.lexaloffle.com/pico-8.php) and we do recommend that you buy a copy if you can. Its an awesome piece of software and it also comes with the tools to make your own games.
