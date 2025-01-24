@@ -126,16 +126,6 @@ Once the above is set up is you have 2 options for playing games through Pico-8'
 - Refresh EmulationStation by pressing ++"START"++ to open the Main Menu then select `Game Settings > Update Gamelists`.
 - You should now be able to launch the game by selecting it from the gamelist.
 
-## Controls
-
-### Emulator/Core: Pico-8
-
-| Button | Action |
-| -- | -- |
-| ++"A(SOUTH)"++ | X/V |
-| ++"B(EAST)"++ | O/Z/C |
-| ++"START"++ | Menu |
-
 ##
 
 ## SCUMMVM
