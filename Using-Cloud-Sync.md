@@ -147,7 +147,7 @@ The rsync-rules.conf configuration file contains the pattern used by rsync to kn
 
 To create custom match rules, use - to exclude and + to include.  Use caution as a mismatched rule can copy every single file from the source path or no files at all.
 
-## Setting Up Rclone detailed example
+## Rclone detailed example
 This example configures rclone to use Dropbox
 
 Rclone provide detailed examples for connecting to all supported cloud servers, including [Rclone Dropbox example](https://rclone.org/dropbox/)
