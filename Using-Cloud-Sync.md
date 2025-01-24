@@ -79,23 +79,24 @@ Using Rclone is easy, however configuration must be performed manually before it
 
 rclone.cfg is stored in `/storage/.config/rclone/rclone.conf` and can be copied from another device but only after the destination device has booted into UnofficialOS (so copy to secondary sd, boot device, launch 351files, copy from there to proper path above)
 
-## Setup Rclone
-### Credentialed Access
+### Setup Rclone
+
+#### Credentialed Access
 To set up rclone, open an ssh connection to your handheld using PowerShell ssh, putty, or ssh on Linux and Mac.
 * Username: root (all lower case!)
 * Password: (To get the root password, press Start, then Select System Settings.)
 * Connection: (Your device, example RG552 or RG351MP.)
 
-### Example using PowerShell ssh, Linux, or macOS:
+#### Example using PowerShell ssh, Linux, or macOS:
 ```ssh root@RG552```
 
-### Setting up Rclone
+#### Setting up Rclone
 Now that you're connected you will need to configure Rclone.  This process is menu driven, but also requires steps on your PC.  To complete configuration of Rclone, run `rclone config` in your ssh session and then follow the provider documentation and headless configuration steps to configure it for your cloud provider of choice.
 
 * [Rclone Provider Documentation](https://rclone.org/#providers)
 * [Rclone Headless Configuration](https://rclone.org/remote_setup/)
 
-[See detailed setup example below](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Drives/#setting-up-rclone-detailed-example) 
+[See detailed setup example below](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Sync#setting-up-rclone-detailed-example) 
 
 ### Using Rclone
 In UnofficialOS you are able to mount your cloud drive like any other storage device, as long as you are network connected.  To mount your cloud drive, press Start, select Network Settings, and then select the Mount Cloud Drive option.  This drive is available on /storage/cloud by default, and is accessible from ssh and from 351Files.  To mount the cloud drive over ssh use ```rclonectl mount``` to mount the drive and ```rclonectl unmount``` to unmount it.
@@ -147,12 +148,12 @@ The rsync-rules.conf configuration file contains the pattern used by rsync to kn
 
 To create custom match rules, use - to exclude and + to include.  Use caution as a mismatched rule can copy every single file from the source path or no files at all.
 
-## Rclone detailed example
+### Setting Up Rclone detailed example
 This example configures rclone to use Dropbox
 
 Rclone provide detailed examples for connecting to all supported cloud servers, including [Rclone Dropbox example](https://rclone.org/dropbox/)
 
-### Configure cloud backup connection on UnofficialOS device using ssh
+#### Configure cloud backup connection on UnofficialOS device using ssh
 From the terminal command line type
 ```
 rclone version
@@ -201,7 +202,7 @@ Instructions are provided explaining how to authorize the connection from the re
 
 Device with web-browser is required for authorization: Use pc to authorize connection
 
-### Install and run rclone on machine with a web-browser to authorize connection to cloud service
+#### Install and run rclone on machine with a web-browser to authorize connection to cloud service
 
 Download rclone on a device with a web-browser so rclone can use a web-page to authorize the connection by allowing you to login with your authorization credentials for the cloud service
 
@@ -229,7 +230,7 @@ Copy token to paste into UnofficialOS ssh
 
 Copy the entire token
 
-### Update UnofficialOS with authorization token
+#### Update UnofficialOS with authorization token
 
 Paste authorization token into UnofficialOS command prompt, then type `y` to confirm that the remote connection is correct
 
@@ -248,4 +249,4 @@ where `rg503` is the name of the remote connection (rclone example names the rem
 
 The names of the top-level folders within Dropbox cloud service will be displayed
 
-Now that the connection is set up and authorized [Using Rclone](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Drives#using-rclone) and [Using Cloud Backup and Restore](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Drives#using-cloud-backup-and-restore) explain how to configure and use the connection for backup
+Now that the connection is set up and authorized [Using Rclone](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Sync#using-rclone) and [Using Cloud Backup and Restore](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Sync#using-cloud-backup-and-restore) explain how to configure and use the connection for backup
