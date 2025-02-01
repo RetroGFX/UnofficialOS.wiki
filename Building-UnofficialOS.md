@@ -131,17 +131,17 @@ sudo apt install gcc make git unzip wget \
                 qemu-user-binfmt zstd parted imagemagick docker.io
 ```
 
-Next, build the version of UnofficialOS for your device.  See the table above for dependencies.  If you're building for the RG351V, RG351P will be built first to provide the build root dependency.  To execute a build, run `make {device}`
+Next, build the version of UnofficialOS for your device.  See the table above for dependencies. To execute a build, run `make {device}`
 
 ```
-make RG351V
+make RK3326
 ```
 
 ### Building a single package
 It is also possible to build individual packages.
 ```
-DEVICE=RG351V ARCH=aarch64 ./scripts/clean busybox
-DEVICE=RG351V ARCH=aarch64 ./scripts/build busybox
+PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64 ./scripts/clean busybox
+PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64 ./scripts/build busybox
 ```
 
 > Note: Emulation Station package build requires additional steps because its source code located in a separate repository, see instructions inside, [link](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/ui/emulationstation/package.mk).
@@ -206,9 +206,9 @@ If you already have a build for your device made using the above process, it's s
 ```
 # Update the package version for a new package, or apply your patch as above.
 vim/emacs/vscode/notepad.exe
-# Export the variables needed to complete your build, we'll assume you are building for the RG503, update the device to match your configuration.
+# Export the variables needed to complete your build, we'll assume you are building for the RG552, update the device to match your configuration.
 export DISTRO=UnofficialOS OS_VERSION=$(date +%Y%m%d) BUILD_DATE=$(date)
-export PROJECT=Rockchip ARCH=aarch64 DEVICE=RG503
+export PROJECT=Rockchip ARCH=aarch64 DEVICE=RK3399
 # Clean the package you are building.
 ./scripts/clean emulationstation
 # Build the package.
