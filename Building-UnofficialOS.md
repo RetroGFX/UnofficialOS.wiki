@@ -104,8 +104,8 @@ git checkout uos-dev
 ### Building with Docker
 Building UnofficialOS is easy, the fastest and most recommended method is to instruct the build to use Docker, this is only known to work on a Linux system.  To build UnofficialOS with Docker use the table below.
 
-| Device | Dependency | Docker Command | Manual Command |
-| ---- | ---- | ---- |
+|Device|Dependency|Docker Command|Manual Command|
+|----|----|----|----|
 |AMD64||`make docker-AMD64`|`make AMD64`|
 |RK3566_BSP||`make docker-RK3566-BSP`|`make RK3566-BSP`|
 |RK3566-BSP-X55||`make docker-RK3566-BSP-X55`|`make RK3566-BSP-X55`|
