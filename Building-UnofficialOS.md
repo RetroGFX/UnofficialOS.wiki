@@ -104,19 +104,16 @@ git checkout uos-dev
 ### Building with Docker
 Building UnofficialOS is easy, the fastest and most recommended method is to instruct the build to use Docker, this is only known to work on a Linux system.  To build UnofficialOS with Docker use the table below.
 
-| Device | Dependency | Docker Command |
+| Device | Dependency | Docker Command | Manual Command |
 | ---- | ---- | ---- |
-|RG552||```make docker-RG552```|
-|RG503||```make docker-RG503```|
-|RG353P|RG503|```make docker-RG353P```|
-|RG353V|RG503|```make docker-RG353P```|
-|RG353M|RG503|```make docker-RG353P```|
-|RG351P||```make docker-RG351P```|
-|RG351V|RG351P|```make docker-RG351V```|
-|RG351MP|RG351P|```make docker-RG351MP```|
-|RGB20S|RG351P|```make docker-RGB20S```|
-|handheld||```make docker-handheld```|
-|ALL DEVICES||```make docker-world```|
+|AMD64||`make docker-AMD64`|`make AMD64`|
+|RK3566_BSP||`make docker-RK3566-BSP`|`make RK3566-BSP`|
+|RK3566-BSP-X55||`make docker-RK3566-BSP-X55`|`make RK3566-BSP-X55`|
+|RK3588||`make docker-RK3588`|`make RK3588`|
+|RK3326||`make docker-RK3326`|`make RK3326`|
+|RK3399||`make docker-RK3399`|`make RK3399`|
+|S922X||`make docker-S922X`|`make S922X`|
+|ALL DEVICES||`make docker-world`|`make world`|
 
 > Devices that list a dependency require the dependency to be built first as that build will be used as the root of the device you are building.  This will be done automatically by the build tooling when you start a build for your device.
 
@@ -164,7 +161,7 @@ export LOCAL_WIFI_KEY=secret
 
 **Screenscraper, GamesDB, and RetroAchievements**
 
-To enable Screenscraper, GamesDB, and RetroAchievements, register at each site and apply the api keys in ~/developer_settings.conf or add them as environment variables. Unsetting one of the variables will disable it in EmulationStation. This configuration is picked up by EmulationStation during the build.
+To enable Screenscraper, GamesDB, and RetroAchievements, register at each site and apply the api keys in `${HOME}/.UnofficialOS/options` or add them as environment variables. Unsetting one of the variables will disable it in EmulationStation. This configuration is picked up by EmulationStation during the build.
 
 ```
 # Apply for a Screenscraper API Key here: https://www.screenscraper.fr/forumsujets.php?frub=12&numpage=0
