@@ -100,6 +100,6 @@ Releases of UnofficialOS may have sepcific considerations or requirements based 
   * Brightness Down: F+Vol-Down or Select+Dpad-Right on some units
   * Volume Up/Down: Select+Dpad-Up on some units
   * Volume Up/Down: Select+Dpad-Down on some units
-> Note: RG552 and Win600 use R2 rather than F, and some units use select instead of the F key.
+> Note: RG552 and Win600 use R2 rather than F, and some units use Select instead of the F key.
 ## Credits
 Like any Linux distribution, this project is not the work of one person. It is the work of many persons all over the world who have developed the open source bits without which this project could not exist. Special thanks to JELOS, CoreELEC, LibreELEC, Anbernic, and to developers and contributors across the ARM handheld community.
