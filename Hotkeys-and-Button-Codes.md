@@ -21,11 +21,11 @@ By default UnofficialOS will detect your controller and configure RetroArch hotk
   * Back 5s: L1
   * Skip 60s: R2
   * Back 60s: L2
-  * Brightness Up: Fn+Vol-Up
-  * Brightness Down: Fn+Vol-Down
-> RG552, and Win600 use R2 rather than FN + Vol-Up/Down for brightness.
-
-[Reference](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/jelos/profile.d/98-jslisten)
+  * Brightness Up: F+Vol-Up or Select+Dpad-Left on some units
+  * Brightness Down: F+Vol-Down or Select+Dpad-Right on some units
+  * Volume Up: Select+Dpad-Up on some units
+  * Volume Down: Select+Dpad-Down on some units
+> RG552 and Win600 use R2 rather than F, and some units use Select instead of the F key.
 
 # Emulator Hotkeys and Button Assignments
 <table>
@@ -225,7 +225,7 @@ SELECT+R2:    fast-forward toggle
   </td>
   </tr>
   <tr>
-    <td><a href="https://github.com/christianhaitian/PortMaster/blob/main/README.md">Port Master</a></td><td><a href="https://github.com/christianhaitian/PortMaster/wiki">Port Installer</a></td>
+    <td><a href="https://portmaster.games/">Port Master</a></td><td><a href="https://portmaster.games/">Port Installer</a></td>
   </tr>
 </table>
 
