@@ -10,8 +10,6 @@ If your device has access to the internet you can update UnofficialOS directly f
 2. Select `System Settings`
 3. Scroll to the `System Update` header and select `Start Update`
 
-!!! info "You can also view the change log for the latest release by selecting the `Change Log` before you update."
-
 ## Option 2: Manual Update
 
 If you device does not have access to the internet you can still update manually
