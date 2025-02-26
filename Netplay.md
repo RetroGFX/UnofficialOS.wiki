@@ -1,4 +1,4 @@
-# :material-vector-link: Network Play
+# Network Play
 
 RetroArch network play for up to 4 players is available across all WIFI enabled devices supported by UnofficialOS.  Before continuing, please make sure that all devices are updated to the same version of the operating system.
 
