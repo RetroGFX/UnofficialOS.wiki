@@ -17,8 +17,8 @@
     * ```ssh-copy-id root@UnofficialOS```
 ## I have a device with single storage and I can't see the games partition in Windows or macOS.
   * UnofficialOS does not create an ExFAT partition on SD1, and expands the full partition using ext4.  You can copy files back and forth to this device using SAMBA over a network, or by loading your files onto a EXT4, ExFAT, or FAT32 formatted usb stick and copy them with 351FILES or over ssh.
-    * Windows Users can connect to their device by unc path using the device name such as ```\\RG351P``` or by IP ```\\device IP address``` into the address bar in Windows Explorer.
-    * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter ```smb://RG351P``` or ```smb://device IP address```.
+    * Windows Users can connect to their device by unc path using the device name such as ```\\RK3326``` or by IP ```\\device IP address``` into the address bar in Windows Explorer.
+    * Mac users can connect by selecting "Go" from the Finder menu, followed by "Connect to Server", then enter ```smb://RK3326``` or ```smb://device IP address```.
   * Log in as root.  The root password is required for access which can be found in the system menu.
 ## I'm using an Intel or AMD based device and I have no sound.
   * Press Start, select System Settings, and then try choosing a new audio output path.
