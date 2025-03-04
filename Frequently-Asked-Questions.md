@@ -3,7 +3,7 @@
 ## Do you plan to add additional ports, software, or emulators?
   * We are a community developed distribution, and we believe that it is the responsibility of the person who wants a new feature to develop and contribute that feature. If you would like to add something to UnofficialOS, pull requests are welcomed.  Please review our [code of conduct](https://github.com/RetroGFX/UnofficialOS/blob/main/CODE_OF_CONDUCT.md), our [contributing guidelines](https://github.com/RetroGFX/UnofficialOS/blob/main/CONTRIBUTING.md), and our [build guide](https://github.com/RetroGFX/UnofficialOS/blob/main/BUILDING.md) before submitting your first pull request.
 ## Which emulators and game engines are supported by UnofficialOS?
-  * [See UnofficialOS emulators and game engines](https://github.com/RetroGFX/distribution/wiki/UnofficialOS-emulators-and-game-engines)
+  * [See UnofficialOS emulators and game engines](https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines)
 ## Will you support my device?
   * If you send us devices and source code, we'll consider it.  Reach out to us on Discord to get started.
 ## What if you stop working on UnofficialOS?
@@ -34,7 +34,15 @@ reboot
 mkdir -p /storage/roms/c64 /storage/c64 2>&1 >/dev/null
 mount --bind /storage/roms/c64 /storage/c64
 chmod 0755 /storage/.config/autostart/001-bind
+
 ```
+## EmuStation displays duplicate game titles. How can I disable a file extension to remove the duplicates? (e.g. display only `.cue` and don't display `.bin` files for PlayStation)
+
+* Within EmuStation, select the relevant game system (e.g. PlayStation)
+* Press `Select` to View Options
+* In View Options section, choose View Customisation
+* Under File Extensions, deselect any file extensions that are not required (e.g. deselect `.bin` for PlayStation when also using `.cue` files)
+
 ## How do I edit ```es_systems.cfg``` (for example, to modify the list of systems in EmuStation, add a custom core or script, or change the order that systems are displayed)?
 
   * Copy the custom version of ```es_systems.cfg``` to ```~/.config/emulationstation```
