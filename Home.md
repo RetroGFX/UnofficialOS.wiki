@@ -48,7 +48,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 > <sup>1</sup> While not technically supported, UnofficialOS is known to work well on a variety of generic x86_64 devices including gaming PCs, mini PCs, and laptop computers.
 
 ## Community
-The UnofficialOS community utilizes Discord for discussion, if you would like to join us please use this link: &nbsp;[:simple-discord: Discord](https://discord.gg/BdNey2kZrv)
+The UnofficialOS community utilizes Discord for discussion, if you would like to join us please use this link: [Discord](https://discord.gg/BdNey2kZrv)
 
 ## Licenses
 UnofficialOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.
