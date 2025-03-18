@@ -632,9 +632,9 @@
 
 # Retrieving Emulator and Core Details for UnofficialOS
 
-<a href="https://github.com/RetroGFX/UnofficialOS/tree/main/packages/ui/emulationstation/config/common/es_systems.cfg">List of EmulationStation emulation cores and rom extensions</a>
+<a href="https://github.com/RetroGFX/UnofficialOS/blob/main-old/packages/ui/emulationstation/config/device/X86_64/es_systems.cfg">List of EmulationStation emulation cores and rom extensions</a>
 
-<a href="https://github.com/RetroGFX/UnofficialOS/tree/main/packages/games">UnofficialOS emulators and libretro cores</a>
+<a href="https://github.com/RetroGFX/UnofficialOS/tree/main/packages/emulators">UnofficialOS emulators and libretro cores</a>
 
 Retrieving list of all cores using Linux terminal
 ```
