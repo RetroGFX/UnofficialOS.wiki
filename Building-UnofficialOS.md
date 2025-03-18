@@ -107,7 +107,7 @@ Building UnofficialOS is easy, the fastest and most recommended method is to ins
 |Device|Dependency|Docker Command|Manual Command|
 |----|----|----|----|
 |AMD64||`make docker-AMD64`|`make AMD64`|
-|RK3566_BSP||`make docker-RK3566-BSP`|`make RK3566-BSP`|
+|RK3566-BSP||`make docker-RK3566-BSP`|`make RK3566-BSP`|
 |RK3566-BSP-X55||`make docker-RK3566-BSP-X55`|`make RK3566-BSP-X55`|
 |RK3588||`make docker-RK3588`|`make RK3588`|
 |RK3326||`make docker-RK3326`|`make RK3326`|
@@ -118,17 +118,13 @@ Building UnofficialOS is easy, the fastest and most recommended method is to ins
 > Devices that list a dependency require the dependency to be built first as that build will be used as the root of the device you are building.  This will be done automatically by the build tooling when you start a build for your device.
 
 ### Building Manually
-To build UnofficialOS manually, you will need several prerequisite packages installed.
+Manual builds (outside of Docker) are only recommended for developers with specific needs that cannot be met by the Docker approach. The host configuration should match the Docker container as closely as possible, running Ubuntu 22.04 with all packages listed in the Dockerfile.
 
 ```
-sudo apt install gcc make git unzip wget \
-                xz-utils libsdl2-dev libsdl2-mixer-dev libfreeimage-dev libfreetype6-dev libcurl4-openssl-dev \
-                rapidjson-dev libasound2-dev libgl1-mesa-dev build-essential libboost-all-dev cmake fonts-droid-fallback \
-                libvlc-dev libvlccore-dev vlc-bin texinfo premake4 golang libssl-dev curl patchelf \
-                xmlstarlet patchutils gawk gperf xfonts-utils default-jre python-is-python3 xsltproc libjson-perl \
-                lzop libncurses5-dev device-tree-compiler u-boot-tools rsync p7zip libparse-yapp-perl \
-                zip binutils-aarch64-linux-gnu dos2unix p7zip-full libvpx-dev bsdmainutils bc meson p7zip-full \
-                qemu-user-binfmt zstd parted imagemagick docker.io
+sudo apt install bc default-jre file gawk gcc git golang-go gperf libjson-perl libncurses5-dev \
+                libparse-yapp-perl libxml-parser-perl lzop make patchutils python-is-python3  \
+                python3 parted unzip wget curl xfonts-utils xsltproc zip zstd rdfind automake \
+                xmlstarlet libgl1-mesa-dev libxext-dev libwayland-dev wayland-protocols
 ```
 
 Next, build the version of UnofficialOS for your device.  See the table above for dependencies. To execute a build, run `make {device}`
@@ -136,18 +132,19 @@ Next, build the version of UnofficialOS for your device.  See the table above fo
 ```
 make RK3326
 ```
+### Special Env Variables
+For development builds, you can use the following env variables to customize the image or change build time functionality. To make them globally available to the builds, add them to `${HOME}/.UnofficialOS/options`.
 
-### Building a single package
-It is also possible to build individual packages.
-```
-PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64 ./scripts/clean busybox
-PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64 ./scripts/build busybox
-```
-
-> Note: Emulation Station package build requires additional steps because its source code located in a separate repository, see instructions inside, [link](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/ui/emulationstation/package.mk).
-
-### Special env variables
-For development build, you can use the following env variables to customize the image. Some of them can be included in your `.bashrc` startup shell script.
+|Variable|Function|
+|----|----|
+|LOCAL_SSH_KEYS_FILE|Enables using ssh public keys for access without the root password.|
+|LOCAL_WIFI_SSID|The SSID of the network the device should connect to automatically.|
+|LOCAL_WIFI_KEY|The WIFI authentication key for the connection."|
+|SCREENSCRAPER_DEV_LOGIN|Login information for screenscraper.fr.|
+|GAMESDB_APIKEY|Login information for thegamesdb.net.|
+|CHEEVOS_DEV_LOGIN|Login information for retroachievements.org.|
+|CLEAN_PACKAGES|Allows specifying packages to clean during a build.|
+|CONCURRENCY_MAKE_LEVEL|The number of concurrent jobs to use during a build (defaults to the number returned by `nproc`).|
 
 **SSH keys**
 ```
@@ -171,6 +168,24 @@ export GAMESDB_APIKEY="APIKEY"
 # Find your Cheevos Web API key here: https://retroachievements.org/controlpanel.php
 export CHEEVOS_DEV_LOGIN="z=RETROACHIEVEMENTSUSERNAME&y=APIKEYID"
 ```
+
+### Building a single package
+It is also possible to build individual packages.
+```
+PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64 ./scripts/clean busybox
+PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64 ./scripts/build busybox
+```
+
+> Note: Emulation Station package build requires additional steps because its source code located in a separate repository, see instructions inside, [link](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/ui/emulationstation/package.mk).
+
+### Cleaning Additional Packages
+
+``` bash
+make docker-shell
+CLEAN_PACKAGES="linux ppsspp-sa" make RK3588
+exit
+```
+The first and last lines should be omitted if building outside of Docker.
 
 ### Creating a patch for a package
 It is common to have imported package source code modifed to fit the use case. It's recommended to use a special shell script to built it in case you need to iterate over it. See below.
