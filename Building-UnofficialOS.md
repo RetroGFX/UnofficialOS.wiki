@@ -169,7 +169,7 @@ export GAMESDB_APIKEY="APIKEY"
 export CHEEVOS_DEV_LOGIN="z=RETROACHIEVEMENTSUSERNAME&y=APIKEYID"
 ```
 
-### Building a single package
+### Building a Single Package
 It is also possible to build individual packages.
 ```
 PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64 ./scripts/clean busybox
@@ -187,7 +187,7 @@ exit
 ```
 The first and last lines should be omitted if building outside of Docker.
 
-### Creating a patch for a package
+### Creating a Patch for a Package
 It is common to have imported package source code modifed to fit the use case. It's recommended to use a special shell script to built it in case you need to iterate over it. See below.
 
 ```
@@ -202,7 +202,7 @@ mkdir -p ../../packages/network/wireguard-linux-compat/patches/RG503
 diff -rupN wireguard-linux-compat wireguard-linux-compat.orig >../../packages/network/wireguard-linux-compat/patches/RG503/mychanges.patch
 ```
 
-### Creating a patch for a package using git
+### Creating a Patch for a Package Using git
 If you are working with a git repository, building a patch for the distribution is simple.  Rather than using `diff`, use `git diff`.
 ```
 cd sources/emulationstation/emulationstation-098226b/
@@ -216,7 +216,7 @@ git diff >../../../packages/ui/emulationstation/patches/005-mypatch.patch
 
 After patch is generated, one can rebuild an individual package, see section above. The build system will automatically pick up patch files from `patches` directory. For testing, one can either copy the built binary to the console or flash the whole image to the SD card.
 
-### Building an image with your patch
+### Building an Image with Your Patch
 If you already have a build for your device made using the above process, it's simple to shortcut the build process and create an image to test your changes quickly using the process below.
 ```
 # Update the package version for a new package, or apply your patch as above.
