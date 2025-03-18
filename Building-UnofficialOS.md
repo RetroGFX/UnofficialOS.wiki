@@ -218,3 +218,50 @@ export PROJECT=Rockchip ARCH=aarch64 DEVICE=RK3399
 # Generate an image with your new package.
 ./scripts/image mkimage
 ```
+
+## Troubleshooting
+
+The very first build after a fresh checkout is the hardest. Give yourself sufficient time to generate the first build and work through any failures before attempting to modify UnofficialOS. 
+
+Download errors can produce misleading failure messages so beware of chasing red herrings.  A network failure is much more likely than a bug in the makefile, given how frequently it is tested by our CI system and other devs.
+
+### Option 1: Clean the package that failed
+
+Try cleaning the failed package and building again using the following command:
+``` bash
+PROJECT={PROJECT} DEVICE={DEVICE} ARCH={ARCH} ./scripts/clean {PACAKGE NAME}
+```
+
+Use this table to determine the values you should use in the above command:
+
+| For Build | PROJECT | DEVICE | ARCH |
+| ---- | ---- | ---- | ---- |
+| RK3588 | Rockchip | RK3588 | aarch64 |
+| RK3326 | Rockchip | RK3326 | aarch64 |
+| RK3566-BSP | Rockchip | RK3566 | aarch64 |
+| RK3566-BSP-X55 | Rockchip | RK3566-X55 | aarch64 |
+| S922X | Amlogic | S922X | aarch64 |
+
+As an example; if you were buildling `RK3588` and wanted to clean the `mame-lr` package:
+``` bash
+PROJECT=Rockchip DEVICE=RK3588 ARCH=aarch64 ./scripts/clean mame-lr
+```
+
+After cleaning a package you can try to build/install it directly as a quick way to see if the error is resolved.  Just change the script to `install` or `build` depending on what the package requires.
+
+Using our example above (e.g. building for RK3588) mame-lr requires `install` so you can run this command to check it directly
+``` bash
+PROJECT=Rockchip DEVICE=RK3588 ARCH=aarch64 ./scripts/install mame-lr
+```
+
+If that completes without error then running the build for your device should proceed.
+
+### Option 2: Delete the source of the package that failed
+
+If you are still getting an error after trying the above its likely that a download failure occured for the source of the package that is failing. 
+
+In this case; manually delete the relevant package(s) from the `sources` and `build.UnofficialOS-...` directories and start your build again.  This will force that package to be re-downloaded from source and re-built.
+
+### Additional notes
+- In most cases build failures are caused by single package failures which the above options should help resolve. Exhaust all options before using `make clean` for the entire build. That action will delete the build cache and takes hours to regenerate.  
+- As a very last resort, delete the entire local repository and start over. This is VERY rarely needed so please focus on the above options first.
