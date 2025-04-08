@@ -23,7 +23,4 @@ We are working on getting all screen revisions added for the units that need the
 
 UnofficialOS DTB files can be found [here](https://mega.nz/folder/whtxibDZ#0xu7jMi-kVz00leIegcnPA/folder/401nwI4a) and [here](https://drive.google.com/drive/folders/1kHrVOAlIDt1I9Lkjzp-6Ptigcq2E55OT?usp=drive_link)
 
-### Game Console R3XS Repos
-
-DTB files for the R35S and R36S units can be found [here](https://github.com/tech4bot/r35s) and [here](https://github.com/AeolusUX/R36S-DTB)
 
