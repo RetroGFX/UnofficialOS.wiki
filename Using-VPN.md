@@ -197,4 +197,4 @@ You can also use the traditional way of adding a network ID by using ```zerotier
 
 ### Links
 * ZeroTier homepage [link](https://zerotier.com/)
-* Script used to add networks on start [link](https://github.com/RetroGFX/UnofficialOS/blob/uos-realign/packages/network/zerotier-one/scripts/zerotier-join.sh)
+* Script used to add networks on start [link](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/network/zerotier-one/scripts/zerotier-join.sh)
