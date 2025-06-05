@@ -2,7 +2,7 @@
 
 ## GameConsole Devices
 
-For **R3xS** units, there will be overlays in the [mipi-panel-overlays](https://github.com/RetroGFX/mipi-panel-overlays). The R3xS units are pretty straight forward. NOTE: If your joysticks do not work once the device starts, the toggle must be flipped in the ES settings for R36S.
+For **R3xS** units, there will be overlays in the [mipi-panel-overlays](https://github.com/RetroGFX/mipi-panel-overlays) repo. The R3xS units are pretty straight forward. NOTE: If your joysticks do not work once the device starts, the toggle must be flipped in the ES settings for R36S.
 
 1. Create a folder on the root of your UnofficialOS SD card named `overlays`.
 2. Download the right overlay for your device, and rename it to `mipi-panel.dtbo`, and place it in `overlays`.
