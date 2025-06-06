@@ -1,4 +1,4 @@
-# Instructions For GameConsole and Clones Units
+# Instructions For GameConsole and Clone Units
 
 ## GameConsole Devices
 
