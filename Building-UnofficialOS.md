@@ -223,7 +223,7 @@ If you already have a build for your device made using the above process, it's s
 vim/emacs/vscode/notepad.exe
 # Export the variables needed to complete your build, we'll assume you are building for the RG552, update the device to match your configuration.
 export DISTRO=UnofficialOS OS_VERSION=$(date +%Y%m%d) BUILD_DATE=$(date)
-export PROJECT=Rockchip ARCH=aarch64 DEVICE=RK3399
+export PROJECT=Rockchip DEVICE=RK3326 ARCH=aarch64
 # Clean the package you are building.
 ./scripts/clean emulationstation
 # Build the package.
