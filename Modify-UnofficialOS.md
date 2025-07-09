@@ -1,6 +1,6 @@
 # Modifying UnofficialOS
 
-Before modifying UnofficialOS, be sure you can successfully [build](https://github.com/RetroGFX/UnofficialOS/wiki/Building-UnofficialOS) the unmodified `main` or `uos-dev` branch.  Establish a baseline of success before introducing changes to the UnofficialOS source.
+Before modifying UnofficialOS, be sure you can successfully [build](https://github.com/RetroGFX/UnofficialOS/wiki/Building-UnofficialOS) the unmodified `main` or `dev` branch.  Establish a baseline of success before introducing changes to the UnofficialOS source.
 
 ## Building a Single Package
 

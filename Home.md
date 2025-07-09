@@ -26,6 +26,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |Ayn|Loki Zero|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
 |Game Console|R33S|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Game Console|R35S/R36S|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Game Console|K36/Clones|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Gameforce|Ace|Rockchip RK3588S|Rockchip 5.10 BSP Linux|Panfrost|Weston + EmulationStation|
 |GPD|Win 4|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
 |GPD|Win Max 2 (2022)|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|

@@ -92,13 +92,13 @@ Once you have cloned the repo, you will want to determine if you want to build t
 |Branch|Purpose|
 |----|----|
 |main|Stable UnofficialOS sources|
-|uos-dev|Unstable UnofficialOS sources|
+|dev|Unstable UnofficialOS sources|
 
-To check out our development branch, cd into the project directory and checkout `uos-dev`.
+To check out our development branch, cd into the project directory and checkout `dev`.
 
 ```
 cd UnofficialOS
-git checkout uos-dev
+git checkout dev
 ```
 
 ### Building with Docker
@@ -111,6 +111,7 @@ Building UnofficialOS is easy, the fastest and most recommended method is to ins
 |RK3566-BSP-X55||`make docker-RK3566-BSP-X55`|`make RK3566-BSP-X55`|
 |RK3588||`make docker-RK3588`|`make RK3588`|
 |RK3326||`make docker-RK3326`|`make RK3326`|
+|RK3326-CLONE||`make docker-RK3326-CLONE`|`make RK3326-CLONE`|
 |RK3399||`make docker-RK3399`|`make RK3399`|
 |S922X||`make docker-S922X`|`make S922X`|
 |ALL DEVICES||`make docker-world`|`make world`|
@@ -251,10 +252,13 @@ Use this table to determine the values you should use in the above command:
 
 | For Build | PROJECT | DEVICE | ARCH |
 | ---- | ---- | ---- | ---- |
-| RK3588 | Rockchip | RK3588 | aarch64 |
-| RK3326 | Rockchip | RK3326 | aarch64 |
+| AMD64 | PC | AMD64 | x86_64 |
 | RK3566-BSP | Rockchip | RK3566 | aarch64 |
 | RK3566-BSP-X55 | Rockchip | RK3566-X55 | aarch64 |
+| RK3588 | Rockchip | RK3588 | aarch64 |
+| RK3326 | Rockchip | RK3326 | aarch64 |
+| RK3326-CLONE | Rockchip | RK3326-CLONE | aarch64 |
+| RK3399 | Rockchip | RK3399 | aarch64 |
 | S922X | Amlogic | S922X | aarch64 |
 
 As an example; if you were buildling `RK3588` and wanted to clean the `mame-lr` package:
