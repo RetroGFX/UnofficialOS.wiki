@@ -24,6 +24,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |AYANEO|AYANEO 2S|Amd Ryzen 7 7840U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
 |Ayn|Loki Max|Amd Ryzen 7 6800U / (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
 |Ayn|Loki Zero|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
+|BatleXP|G350|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Game Console|R33S|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Game Console|R35S/R36S|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
 |Game Console|K36/Clones|Rockchip RK3326 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
@@ -51,6 +52,10 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 
 ## Community
 The UnofficialOS community utilizes Discord for discussion, if you would like to join us please use this link: [Discord](https://discord.gg/BdNey2kZrv)
+
+## Donate
+Love this project? Please consider supporting us
+https://ko-fi.com/unofficialos
 
 ## Licenses
 UnofficialOS is a Linux distribution that is made up of many open-source components.  Components are provided under their respective licenses.  This distribution includes components licensed for non-commercial use only.
