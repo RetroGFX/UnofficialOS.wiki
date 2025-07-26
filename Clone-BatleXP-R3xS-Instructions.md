@@ -1,4 +1,12 @@
-# Instructions For GameConsole and Clone Units
+# Instructions For BatleXP, GameConsole and Clone Units
+
+## BatleXP G350
+
+For the **G350** a swap of the boot.ini file is required due to issues with detection. This is temporary and should be worked out in a future update
+
+1. Flash the image like normal to your sd card.
+2. Download the edited [boot.ini from here](https://drive.google.com/drive/folders/18ZQ3pszxtRF6xiMtj0VkK_ic29TmCI8F?usp=drive_link) and replace the existing one on the root of your UnofficialOS sd card.
+3. Boot your device.
 
 ## GameConsole Devices
 
