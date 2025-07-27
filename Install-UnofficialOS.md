@@ -7,7 +7,7 @@ UnofficialOS is installed by downloading an image for your device, flashing it t
 * Download the latest version of UnofficialOS for your device from the [releases page](https://github.com/RetroGFX/UnofficialOS/releases).
     * You'll find download links for each device/platform we support under the "`Installation Package Downloads`" header.
     * Make sure to download the correct image for your device.  For example; if you are installing UnofficialOS on a RG351P you would download the `UnofficialOS-RK3326` image.
-    * If you have any questions you can check the [Home](https://github.com/RetroGFX/UnofficialOS/wiki#device-support) section to confirm which image you should download for your specific device.
+    * If you have any questions you can check the [Device Support](https://github.com/RetroGFX/UnofficialOS/wiki#device-support) section to confirm which image you should download for your specific device.
 
 ## Step 2: Flash
 
