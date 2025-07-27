@@ -18,6 +18,6 @@ When you exit the network settings menu your network should activiate.
 
 - If you want to transfer games over the network make sure to turn enable SSH and Samba under `Network Services`.  You can read more about that on the [Add Games](https://github.com/RetroGFX/UnofficialOS/wiki/Add-Games) page.
 - If you want to enable netplay to be able to play multiplayer across devices please see the page on [Netplay](https://github.com/RetroGFX/UnofficialOS/wiki/Netplay).
-- Check out [Cloud Sync](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Sync) to see the available options and steps for setting up cloud sync services.
+- Check out [Cloud Sync](https://github.com/RetroGFX/UnofficialOS/wiki/Cloud-Sync) to see the available options and steps for setting up cloud sync services.
 - If you would like to earn achievements while playing games please check out [RetroAchievements](https://github.com/RetroGFX/UnofficialOS/wiki/Retro-Achievements)
 - If you have pre-existing collections you can use NFS(Network File System) to mount an NFS share which will be merged with the internal storage to quickly access pre-curated collections instantly(sometimes refered to as streaming) see [Add Games](https://github.com/RetroGFX/UnofficialOS/wiki/Add-Games)

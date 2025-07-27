@@ -249,4 +249,4 @@ where `rg503` is the name of the remote connection (rclone example names the rem
 
 The names of the top-level folders within Dropbox cloud service will be displayed
 
-Now that the connection is set up and authorized [Using Rclone](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Sync#using-rclone) and [Using Cloud Backup and Restore](https://github.com/RetroGFX/UnofficialOS/wiki/Using-Cloud-Sync#using-cloud-backup-and-restore) explain how to configure and use the connection for backup
+Now that the connection is set up and authorized [Using Rclone](https://github.com/RetroGFX/UnofficialOS/wiki/Cloud-Sync#using-rclone) and [Using Cloud Backup and Restore](https://github.com/RetroGFX/UnofficialOS/wiki/Cloud-Sync#using-cloud-backup-and-restore) explain how to configure and use the connection for backup
