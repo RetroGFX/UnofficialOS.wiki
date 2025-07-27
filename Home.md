@@ -85,7 +85,7 @@ Releases of UnofficialOS may have sepcific considerations or requirements based 
 ## Network Access
 * The username for ssh and samba access is "root". The root password is generated during every boot, it can be found in the System Settings menu.
 
-## RetroArch [Hotkeys](https://github.com/RetroGFX/UnofficialOS/wiki/Hotkeys)
+## RetroArch [Hotkeys](https://github.com/RetroGFX/UnofficialOS/wiki/Hotkeys-and-Button-Codes)
 * Hotkey Enable: Select (Hold)
   * Exit: Start (Press Twice)
   * Menu: X
@@ -97,7 +97,7 @@ Releases of UnofficialOS may have sepcific considerations or requirements based 
   * Fast-Forward Toggle: R2
 > Note: X and Y are reversed on some devices, this is normal behavior.
 
-## Global [Hotkeys](https://github.com/RetroGFX/UnofficialOS/wiki/Hotkeys)
+## Global [Hotkeys](https://github.com/RetroGFX/UnofficialOS/wiki/Hotkeys-and-Button-Codes)
   * Pause: Start
   * Quit: Start+Select
   * Force-Close: L1+Start+Select
