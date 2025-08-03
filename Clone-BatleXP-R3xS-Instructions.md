@@ -28,3 +28,26 @@ For **K36 and CLONE** units there's a little extra that needs to be done.
 5. Boot your device.
 
 The joypad setup tool can be found under the TOOLS menu in EmulationStation.
+
+## Clone Devices With Audio Issues
+
+There is a few devices that have issues with the audio, whether they use the `invert headphone detection` checkbox on the webtool or not. This is due to some boards having reversed polarity that conflicts with the device quirks on the unit. The way to know for sure if your unit has this issue is by:
+
+1. Trying the webtool overlay twice, with the `invert headphone detection` checkbox checked and unchecked.
+2. Speakers only work with the headphones plugged in, or after plugging them in and unplugging them.
+
+The solution to this is described below. I suggest having the 2 inverted and uninverted overlays ready to try once these steps are completed.
+
+1. Insert sd card into your PC, and go to the partition with the overlays folder, labeled `UNOFFICIALOS`
+2. Find the .dtb named `rk3326-k36-clone.dtb` and either **delete** it, or **rename** it, example `rk3326-k36-clone.dtb.orig`
+3. **RENAME** the .dtb named `rk3326-k36-clone-v2.dtb` to `rk3326-k36-clone.dtb`
+4. Boot the device with one of the overlays and test your audio. Also check that under `START/System Settings/System Information` your device says **Game Console K36 V2**
+5. If there still isn't audio, try the other overlay, one should work fine now. 
+
+### Known Affected Units
+
+1. Batman clones (T16Max, S600, H50Pro)
+2. R36S clone
+3. R36 Ultra
+
+There may be more, but these are the known devices so far.
