@@ -14,7 +14,7 @@ For the **G350** a swap of the boot.ini file is required due to issues with dete
 
 This method is useful if you don't want to download the boot.ini every time you update or flash UnofficialOS.
 
-1. After flashing/updating UnofficialOS, open the boot.ini on the root od your sd card.
+1. After flashing/updating UnofficialOS, open the boot.ini on the root of your sd card.
 2. Delete this section in the boot.ini with a text editor:
 ``` bash linenums="1"
 if test ${hwrev} = 'rg351v'; then
