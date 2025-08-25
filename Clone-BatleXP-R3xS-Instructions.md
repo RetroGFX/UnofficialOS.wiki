@@ -2,6 +2,8 @@
 
 ## BatleXP G350
 
+### Swap boot.ini
+
 For the **G350** a swap of the boot.ini file is required due to issues with detection. **Please be aware that the boot.ini WILL GET REPLACED when updating, either manually or OTA, and will require these steps to be followed again.** This is temporary and should be worked out in a future update.
 
 1. Flash the image like normal to your sd card.
