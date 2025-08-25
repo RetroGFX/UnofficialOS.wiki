@@ -12,13 +12,17 @@ For the **G350** a swap of the boot.ini file is required due to issues with dete
 
 1. After flasing/updating UnofficialOS, open the boot.ini on the root od your sd card.
 2. Delete this section in the boot.ini with a text editor:
-`if test ${hwrev} = 'rg351v'; then
+``` bash linenums="1"
+if test ${hwrev} = 'rg351v'; then
   load mmc 1:1 ${dtb_loadaddr} rk3326-k36-clone.dtb
 elif test ${hwrev} = 'r33s'; then
   load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r33s.dtb
-fi`
+fi
+```
 3. Replace the deleted lines with this line:
-`load mmc 1:1 ${dtb_loadaddr} rk3326-batlexp-g350.dtb`
+``` bash linenums="1"
+load mmc 1:1 ${dtb_loadaddr} rk3326-batlexp-g350.dtb
+```
 4. Boot your device.
 
 ## GameConsole Devices
