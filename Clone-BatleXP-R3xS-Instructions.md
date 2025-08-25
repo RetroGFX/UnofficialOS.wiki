@@ -8,6 +8,19 @@ For the **G350** a swap of the boot.ini file is required due to issues with dete
 2. Download the edited [boot.ini from here](https://drive.google.com/drive/folders/18ZQ3pszxtRF6xiMtj0VkK_ic29TmCI8F?usp=drive_link) and replace the existing `boot.ini` on the root of your UnofficialOS sd card.
 3. Boot your device.
 
+### Alternative Method (Manual boot.ini Edit)
+
+1. After flasing/updating UnofficialOS, open the boot.ini on the root od your sd card.
+2. Delete this section in the boot.ini with a text editor:
+`if test ${hwrev} = 'rg351v'; then
+  load mmc 1:1 ${dtb_loadaddr} rk3326-k36-clone.dtb
+elif test ${hwrev} = 'r33s'; then
+  load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r33s.dtb
+fi`
+3. Replace the deleted lines with this line:
+`load mmc 1:1 ${dtb_loadaddr} rk3326-batlexp-g350.dtb`
+4. Boot your device.
+
 ## GameConsole Devices
 
 For **R3xS** units, there will be overlays in the [mipi-panel-overlays](https://github.com/RetroGFX/mipi-panel-overlays) repo. The R3xS units are pretty straight forward. NOTE: If your joysticks do not work once the device starts, the toggle must be flipped in the ES settings for R36S.
@@ -24,7 +37,7 @@ For **K36 and CLONE** units there's a little extra that needs to be done.
 1. Go to the [UnofficialOS webtool](https://overlays.unofficialos.org/) and commit your stock dtb. That's the dtb that came with the original OS when you first bought the unit. It'll be on your stock SD card, and you can plug that into your computer.
 2. Please do not invert the sticks with the webtool until you try to calibrate the sticks with the tool on the device itself. (If this doesn't work 100%, use the webtool to invert sticks if needed).
 3. The webtool takes in that stock dtb file and will generate an overlay.
-4. In your UnofficialOS SD card, create a directory called `overlays` and place the file that the webtool generates in there.
+4. On your UnofficialOS SD card, create a directory called `overlays` and place the file that the webtool generates in there.
 5. Boot your device.
 
 The joypad setup tool can be found under the TOOLS menu in EmulationStation.
