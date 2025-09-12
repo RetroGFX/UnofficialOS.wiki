@@ -554,7 +554,7 @@
     <td>SA: <a href="https://ppsspp.org">ppsspp</a></td><td></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">PlayStation Vita</td><td>RA: <a href="https://github.com/Vita3K/Vita3K-libretro">vita3k</a></td><td rowspan="2">
+    <td rowspan="2" valign="top">PlayStation Vita <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">*</a></td><td>RA: <a href="https://github.com/Vita3K/Vita3K-libretro">vita3k</a></td><td rowspan="2">
 
 ```psvita```</td><td rowspan="2">.vpk .VPK .zip .ZIP .7z .7Z</td><td></td>
   </tr>
@@ -845,4 +845,4 @@ cat /tmp/cores/yabasanshiro_libretro.info
 ```
 
 # Emulation Support Across Devices
-Support for Game Cube, Wii, Wii U, PS2, PS3, Xbox, and 3DS is not available on all devices.  Please see the [emulation virtual package source code](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/virtual/emulators/package.mk) for current availability.
+Support for Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available on all devices.  Please see the [emulation virtual package source code](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/virtual/emulators/package.mk) for current availability.
