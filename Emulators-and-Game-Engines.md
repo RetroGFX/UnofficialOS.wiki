@@ -736,7 +736,7 @@
 ```build```</td><td>[.build](https://github.com/RetroGFX/UnofficialOS/wiki/UnofficialOS-Game-Engines-and-Associated-Launch-Files#build-files)</td><td><a href="https://zdoom.org/wiki/Raze#Supported_games">Supported games</a></td>
   </tr>
   <tr>
-    <td>XO-CHIP/S-CHIP/CHIP-8</td><td>CHIP</td><td>RA: <a href="https://docs.libretro.com/library/jaxe/"><strong>(jaxe)</strong></a></td><td>
+    <td>CHIP-8/XO-CHIP/S-CHIP</td><td>CHIP</td><td>RA: <a href="https://docs.libretro.com/library/jaxe/"><strong>(jaxe)</strong></a></td><td>
 
 ```chip-8```</td><td>.ch8 .CH8 .sc8 .SC8 .xo8 .XO8</td><td></td>
   </tr>
@@ -756,11 +756,6 @@
 
 ```easyrpg```</td><td>.zip .ZIP .easyrpg .EASYRPG .ldb .LDB</td><td><a href="https://itch.io/games/made-with-easyrpg">itch.io games</a></td>
   </tr>
-  <tr>
-    <td>Zmachine</td><td>Infocom</td><td>RA: <a href="https://github.com/icculus/mojozork"><strong>(mojozork)</strong></a></td><td>
-
-```zmachine```</td><td>.dat .DAT .zip .ZIP .z1 .Z1 .z2 .Z2 .z3 .Z3 .z4 .Z4 .z5 .Z5 .z6 .Z6 .z7 .Z7 .z8 .Z8</td><td></td>
-  </tr>
   <tr>  
     <td>J2ME</td><td>Sun Microsystems</td><td>RA: <a href="https://github.com/hex007/freej2me"><strong>(freej2me)</strong></a></td><td>
 
@@ -776,6 +771,11 @@
   </tr>
   <tr>
     <td>SA: <a href="https://www.lexaloffle.com/pico-8.php">pico-8</a></td>
+  </tr>
+  <tr>
+    <td>PortMaster</td><td>Ports</td><td><a href="https://github.com/PortsMaster/PortMaster-GUI"><strong>(PortMaster)</strong></a></td><td>
+    
+```ports```</td><td>.sh .SH</td><td><a href="https://portmaster.games/games.html">various</a></td>
   </tr>
   <tr>
     <td>Quake</td><td>id Software</td><td>RA: <a href="https://docs.libretro.com/library/tyrquake"><strong>(tyrquake)</strong></a></td><td>
@@ -811,7 +811,7 @@
 ```vircon32```</td><td>.v32 .V32</td><td><a href="https://docs.libretro.com/library/vircon32/#bios">vircon32</a></td>
   </tr>
   <tr>
-    <td><a href="https://wasm4.org/play/">WASM-4</a></td><td>WebAssembly</td><td>RA: <a href="https://docs.libretro.com/library/wasm-4/"><strong>(wasm4)</strong></a></td><td>
+    <td>WASM-4</td><td>WebAssembly</td><td>RA: <a href="https://docs.libretro.com/library/wasm-4/"><strong>(wasm4)</strong></a></td><td>
     
 ```wasm4```</td><td>.wasm .WASM</td><td><a href="https://wasm4.org/play/">various</a></td>
   </tr>  
@@ -821,9 +821,9 @@
 ```idtech```</td><td>.wl6 .WL6 .nd3 .ND3 .sod .SOD .sdm .SDM .wl1 .WL1 .pk3 .PK3 .exe .EXE</td><td><a href="https://docs.libretro.com/library/ecwolf/#bios">ecwolf.pk3</a></td>
   </tr>
   <tr>
-    <td><a href="https://portmaster.games/">PortMaster</a></td><td>Ports</td><td><a href="https://github.com/PortsMaster/PortMaster-GUI"><strong>(PortMaster)</strong></a></td><td>
-    
-```ports```</td><td>.sh .SH</td><td><a href="https://portmaster.games/games.html">various</a></td>
+    <td>Zmachine</td><td>Infocom</td><td>RA: <a href="https://github.com/icculus/mojozork"><strong>(mojozork)</strong></a></td><td>
+
+```zmachine```</td><td>.dat .DAT .zip .ZIP .z1 .Z1 .z2 .Z2 .z3 .Z3 .z4 .Z4 .z5 .Z5 .z6 .Z6 .z7 .Z7 .z8 .Z8</td><td></td>
   </tr>
 </table>
 
