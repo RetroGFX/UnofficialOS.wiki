@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th align="left">System</th><th align="left">Manufacturer</th><th align="left">Emulator</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+    <th align="left">System</th><th align=## Consolesleft">Manufacturer</th><th align="left">Emulator</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
 
 ```roms/bios```; see also 
 
@@ -65,7 +65,7 @@
   </tr>
 </table>
 
-# Consoles and Portables
+# Consoles 
 
 <table>
   <tr>
@@ -76,12 +76,7 @@
 ```game settings, missing bios``` </th>
   </tr>
   <tr>
-    <td>Arduino</td><td>Arduboy</td><td>RA: <a href="https://github.com/libretro/arduous"><strong>(arduous)</strong></a></td><td>
-
-```arduboy```</td><td>.hex .HEX</td><td></td>
-  </tr>
-  <tr>
-    <td rowspan="6" valign="top">Atari</td><td>Atari 2600</td><td>RA: <a href="https://docs.libretro.com/library/stella/"><strong>(stella)</strong></a></td><td>
+    <td rowspan="4" valign="top">Atari</td><td>Atari 2600</td><td>RA: <a href="https://docs.libretro.com/library/stella/"><strong>(stella)</strong></a></td><td>
 
 ```atari2600```</td><td>.a26 .A26 .bin .BIN .zip .ZIP .7z .7Z</td><td></td>
   </tr>
@@ -101,33 +96,9 @@
 ```atarijaguar```</td><td>.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Lynx</td><td>RA: <a href="https://docs.libretro.com/library/handy"><strong>(handy)</strong></a>, <a href="https://docs.libretro.com/library/beetle_lynx">beetle_lynx</a></td><td rowspan="2">
-
-```atarilynx```</td><td rowspan="2">.lnx .LNX .o .O .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/handy/#bios">handy</a>, <a href="https://docs.libretro.com/library/beetle_lynx/#bios">beetle_lynx</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/lynx.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="5" valign="top">Bandai</td><td>SuFami Turbo</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a></td><td>
+    <td>Bandai</td><td>SuFami Turbo</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a></td><td>
 
 ```sufami```</td><td>.st .ST .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/snes9x/#bios">snes9x</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Wonderswan</td><td>RA: <a href="https://docs.libretro.com/library/beetle_cygne"><strong>(beetle_wswan)</strong></a></td><td rowspan="2">
-
-```wonderswan```</td><td rowspan="2">.ws .WS .zip .ZIP .7z .7Z</td><td></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/wswan.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Wonderswan Color</td><td>RA: <a href="https://docs.libretro.com/library/beetle_cygne"><strong>(beetle_wswan)</strong></a></td><td rowspan="2">
-
-```wonderswancolor```</td><td rowspan="2">.wsc .WSC .zip .ZIP .7z .7Z</td><td></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/wswan.html">mednafen</a></td>
   </tr>
   <tr>
     <td>belogic</td><td>Uzebox</td><td>RA: <a href="https://docs.libretro.com/library/uzem">uzem</a></td><td>
@@ -218,15 +189,7 @@
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/pce.html">mednafen_pce</a>, <a href="https://mednafen.github.io/documentation/pce_fast.html">mednafen_pce_fast</a></td>
   </tr>
   <tr>
-    <td rowspan="42" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a>, <a href="https://docs.libretro.com/library/melonds_ds/">melonDS-DS</a>, <a href="https://docs.libretro.com/library/desmume/">desmume</a> </td><td rowspan=2>
-
-```nds```</td><td rowspan=2>.nds .NDS .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/melonds/#bios">melonDS</a>, <a href="https://docs.libretro.com/library/melonds_ds/#bios">melonDS-DS</a>, <a href="https://docs.libretro.com/library/desmume/#bios">desmume</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://www.drastic-ds.com">Drastic</a>, <a href="https://melonds.kuribo64.net/">melonds</a></td><td><a href="https://www.drastic-ds.com/viewtopic.php?f=4&t=2">Drastic faq</a>, <a href="https://github.com/melonDS-emu/melonDS">melonds</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Famicom</td><td>RA: <a href="https://docs.libretro.com/library/fceumm">fceumm</a>, <a href="https://docs.libretro.com/library/nestopia_ue"><strong>(nestopia)</strong></a>, <a href="https://docs.libretro.com/library/quicknes/">quicknes</a>, <a href="https://docs.libretro.com/library/mesen/">mesen</a></td><td rowspan="2">
+    <td rowspan="24" valign="top">Nintendo</td><td rowspan="2" valign="top">Famicom</td><td>RA: <a href="https://docs.libretro.com/library/fceumm">fceumm</a>, <a href="https://docs.libretro.com/library/nestopia_ue"><strong>(nestopia)</strong></a>, <a href="https://docs.libretro.com/library/quicknes/">quicknes</a>, <a href="https://docs.libretro.com/library/mesen/">mesen</a></td><td rowspan="2">
 
 ```famicom```</td><td rowspan="2">.nes .NES .unif .UNIF .unf .UNF .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/nestopia_ue/#bios">nestopia</a>, <a href="https://docs.libretro.com/library/fceumm/#bios">fceumm</a>, <a href="https://docs.libretro.com/library/mesen/#bios">mesen</a></td>
   </tr>
@@ -240,58 +203,6 @@
   </tr>
   <tr>
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/nes.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td>Game and Watch</td><td>RA: <a href="https://docs.libretro.com/library/gw"><strong>(gw)</strong></a></td><td>
-
-```gameandwatch```</td><td>.mgw .MGW .zip .ZIP .7z .7Z</td><td></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Boy</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
-
-```gb```</td><td rowspan="2">.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Boy (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
-
-```gbh```</td><td rowspan="2">.gb .GB .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Boy Advance</td><td>RA: <a href="https://docs.libretro.com/library/mgba"><strong>(mgba)</strong></a>, <a href="https://docs.libretro.com/library/gpsp">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://docs.libretro.com/library/vba_next">vba_next</a>, <a href="https://docs.libretro.com/library/beetle_gba">beetle_gba</a></td><td rowspan="2">
-<code>gba</code></td><td rowspan="2" valign="top">.gba .GBA .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/beetle_gba/#bios">beetle_gba</a>, <a href="https://docs.libretro.com/library/gpsp/#bios">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a>, <a href="https://docs.libretro.com/library/vba_next/#bios">vba-next</a></td>
-</tr>
-<tr>
-    <td>SA: <a href="https://github.com/nba-emu/NanoBoyAdvance/">nanoboyadvance</a>, <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gba.html">mednafen</a></td>
-</tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Boy Advance (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/mgba"><strong>(mgba)</strong></a>, <a href="https://docs.libretro.com/library/gpsp">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://docs.libretro.com/library/vba_next">vba_next</a>, <a href="https://docs.libretro.com/library/beetle_gba">beetle_gba</a></td><td rowspan="2">
-
-```gbah```</td><td rowspan="2">.gba .GBA .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/beetle_gba/#bios">beetle_gba</a>, <a href="https://docs.libretro.com/library/gpsp/#bios">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a>, <a href="https://docs.libretro.com/library/vba_next/#bios">vba-next</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gba.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Boy Color</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
-
-```gbc```</td><td rowspan="2">.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Boy Color (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
-
-```gbch```</td><td rowspan="2">.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
   </tr>
   <tr>
     <td rowspan="2" valign="top">Game Cube <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">*</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
@@ -334,11 +245,6 @@
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/nes.html">mednafen</a></td>
   </tr>
   <tr>
-    <td>Pokemon Mini</td><td>RA: <a href="https://docs.libretro.com/library/pokemini"><strong>(pokemini)</strong></a></td><td>
-
-```pokemini```</td><td>.min .MIN .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/pokemini/#bios">pokemini</a></td>
-  </tr>
-  <tr>
     <td rowspan="2" valign="top">Super Nintendo</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a>, <a href="https://docs.libretro.com/library/snes9x_2010">snes9x2010</a>, <a href="https://docs.libretro.com/library/snes9x_2002">snes9x2002</a>, <a href="https://docs.libretro.com/library/snes9x_2005_plus">snes9x2005_plus</a>, <a href="https://docs.libretro.com/library/beetle_bsnes/">beetle_supafaust</a>, <a href="https://docs.libretro.com/library/bsnes_mercury_accuracy/">bsnes_mer_acc</a>, <a href="https://docs.libretro.com/library/bsnes_mercury_balanced/">bsnes_mer_bal</a>, <a href="https://docs.libretro.com/library/bsnes_mercury_performance/">bsnes_mer_per</a></td><td rowspan="2">
 
 ```snes```</td><td rowspan="2">.smc .SMC .fig .FIG .sfc .SFC .swc .SWC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/snes9x/#bios">snes9x</a>, <a href="https://docs.libretro.com/library/bsnes_mercury_accuracy/#bios">bsnes_mer_acc</a>, <a href="https://docs.libretro.com/library/bsnes_mercury_balanced/#bios">bsnes_mer_bal</a>, <a href="https://docs.libretro.com/library/bsnes_mercury_performance/#bios">bsnes_mer_per</a></td>
@@ -366,14 +272,6 @@
     <td>Satellaview</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a>, <a href="https://docs.libretro.com/library/snes9x_2010">snes9x2010</a>, <a href="https://docs.libretro.com/library/snes9x_2002">snes9x2002</a>, <a href="https://docs.libretro.com/library/snes9x_2005_plus">snes9x2005_plus</a></td><td>
 
 ```satellaview```</td><td>.smc .SMC .fig .FIG .bs .BS .sfc .SFC .bsx .BSX .swc .SWC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/snes9x/#bios">snes9x</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Virtual Boy</td><td>RA: <a href="https://docs.libretro.com/library/beetle_vb"><strong>(beetle_vb)</strong></a></td><td rowspan="2">
-
-```virtualboy```</td><td rowspan="2">.vb .VB .zip .ZIP .7z .7Z</td><td></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/vb.html">mednafen</a></td>
   </tr>
   <tr>
     <td rowspan="2" valign="top">Wii <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#retrieving-emulator-and-core-details-for-unofficialos">*</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
@@ -404,27 +302,11 @@
 ```videopac```</td><td>.bin .BIN .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/o2em/#bios">o2em</a></td>
   </tr>
   <tr>
-    <td rowspan="21" valign="top">Sega</td><td rowspan="2" valign="top">Dreamcast</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a>, <a href="https://docs.libretro.com/library/flycast">flycast</a></td><td rowspan="2">
+    <td rowspan="17" valign="top">Sega</td><td rowspan="2" valign="top">Dreamcast</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a>, <a href="https://docs.libretro.com/library/flycast">flycast</a></td><td rowspan="2">
 <code>dreamcast</code></td><td rowspan="2" valign="top">.cdi .CDI .gdi .GDI .chd .CHD .m3u .M3U</td><td rowspan="2" valign="top"><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
 </tr>
 <tr>
     <td>SA: <a href="https://github.com/flyinghead/flycast">flycast</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Gear</td><td>RA: <a href="https://docs.libretro.com/library/gearsystem"><strong>(gearsystem)</strong></a>, <a href="https://docs.libretro.com/library/genesis_plus_gx">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/picodrive">picodrive</a>, <a href="https://docs.libretro.com/library/smsplus">smsplus</a></td><td rowspan="2">
-
-```gamegear```</td><td rowspan="2">.bin .BIN .gg .GG .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gearsystem/#bios">gearsystem</a>, <a href="https://docs.libretro.com/library/picodrive/#bios">picodrive</a>, <a href="https://docs.libretro.com/library/genesis_plus_gx/#bios">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/smsplus/#bios">smsplus</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gg.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Game Gear (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/gearsystem"><strong>(gearsystem)</strong></a>, <a href="https://docs.libretro.com/library/genesis_plus_gx">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/picodrive">picodrive</a>, <a href="https://docs.libretro.com/library/smsplus">smsplus</a></td><td rowspan="2">
-
-```gamegearh```</td><td rowspan="2">.bin .BIN .gg .GG .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gearsystem/#bios">gearsystem</a>, <a href="https://docs.libretro.com/library/picodrive/#bios">picodrive</a>, <a href="https://docs.libretro.com/library/genesis_plus_gx/#bios">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/smsplus/#bios">smsplus</a></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gg.html">mednafen</a></td>
   </tr>
   <tr>
     <td>Sega Mega Drive</td><td>RA: <a href="https://docs.libretro.com/library/genesis_plus_gx"><strong>(genesis_plus_gx)</strong></a>, <a href="https://github.com/libretro/Genesis-Plus-GX-Wide">genesis_plus_gx_wide</a>, <a href="https://docs.libretro.com/library/picodrive">picodrive</a></td><td>
@@ -492,49 +374,17 @@
 ```sg-1000```</td><td>.bin .BIN .sg .SG .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gearsystem/#bios">gearsystem</a>, <a href="https://docs.libretro.com/library/genesis_plus_gx/#bios">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/picodrive/#bios">picodrive</a></td>
   </tr>
   <tr>
-    <td rowspan="5" valign="top">SNK</td><td>Neo Geo CD</td><td>RA: <a href="https://github.com/libretro/neocd_libretro"><strong>(neocd)</strong></a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a></td><td>
+    <td>SNK</td><td>Neo Geo CD</td><td>RA: <a href="https://github.com/libretro/neocd_libretro"><strong>(neocd)</strong></a>, <a href="https://docs.libretro.com/library/fbneo">fbneo</a></td><td>
 
 ```neocd```</td><td>.cue .CUE .iso .ISO .chd .CHD</td><td><a href="https://github.com/libretro/neocd_libretro#required-bios-files">neocd</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Neo Geo Pocket</td><td>RA: <a href="https://docs.libretro.com/library/beetle_neopop"><strong>(beetle_ngp)</strong></a>, <a href="https://docs.libretro.com/library/race/">race</a></td><td rowspan="2">
-
-```ngp```</td><td rowspan="2">.ngc .NGC .ngp .NGP .zip .ZIP .7z .7Z</td><td></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/ngp.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">Neo Geo Pocket Color</td><td>RA: <a href="https://docs.libretro.com/library/beetle_neopop"><strong>(beetle_ngp)</strong></a>, <a href="https://docs.libretro.com/library/race/">race</a></td><td rowspan="2">
-
-```ngpc```</td><td rowspan="2">.ngc .NGC .zip .ZIP .7z .7Z</td><td></td>
-  </tr>
-  <tr>
-    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/ngp.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="9" valign="top">Sony</td><td rowspan="2" valign="top">PlayStation</td><td>RA: <a href="https://docs.libretro.com/library/pcsx_rearmed"><strong>(pcsx_rearmed)</strong></a>, <a href="https://github.com/libretro/swanstation">swanstation</a>, <a href="https://docs.libretro.com/library/beetle_psx/">beetle_psx</a>, <a href="https://github.com/stenzek/duckstation">duckstation</a></td><td rowspan="2">
+    <td rowspan="5" valign="top">Sony</td><td rowspan="2" valign="top">PlayStation</td><td>RA: <a href="https://docs.libretro.com/library/pcsx_rearmed"><strong>(pcsx_rearmed)</strong></a>, <a href="https://github.com/libretro/swanstation">swanstation</a>, <a href="https://docs.libretro.com/library/beetle_psx/">beetle_psx</a>, <a href="https://github.com/stenzek/duckstation">duckstation</a></td><td rowspan="2">
 
 ```psx```</td><td rowspan="2">.bin .BIN .cue .CUE .img .IMG .mdf .MDF .pbp .PBP .toc .TOC .cbn .CBN .m3u .M3U .ccd .CCD .chd .CHD .iso .ISO</td><td><a href="https://docs.libretro.com/library/pcsx_rearmed/#bios">pcsx_rearmed</a>, <a href="https://docs.libretro.com/library/beetle_psx/#bios">beetle_psx</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a>, <a href="https://github.com/stenzek/duckstation">duckstation</a></td><td><a href="https://mednafen.github.io/documentation/psx.html">mednafen</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2" valign="top">PlayStation Portable</td><td>SA: <a href="https://github.com/hrydgard/ppsspp"><strong>(ppsspp)</strong></a></td><td rowspan=2>
-
-```psp```</td><td rowspan="2">.iso .ISO .cso .CSO .pbp .PBP</td><td></td>
-  </tr>
-  <tr>
-    <td>RA: <a href="https://docs.libretro.com/library/ppsspp">ppsspp</a></td><td><a href="https://docs.libretro.com/library/ppsspp/#bios">ppsspp</a></td>
-  </tr>
-  <tr>
-    <td rowspan="2">PSP Minis</td><td>SA: <a href="https://github.com/hrydgard/ppsspp"><strong>(ppsspp)</strong></a></td><td rowspan=2>
-
-```pspminis```</td><td rowspan="2">.iso .ISO .cso .CSO .pbp .PBP</td><td></td>
-  </tr>
-  <tr>
-    <td>RA: <a href="https://docs.libretro.com/library/ppsspp">ppsspp</a></td><td><a href="https://docs.libretro.com/library/ppsspp/#bios">ppsspp</a></td>
   </tr>
   <tr>
     <td rowspan="2" valign="top">PlayStation 2 <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">*</a></td><td>SA: <a href="https://github.com/pcsx2/pcsx2"><strong>(pcsx2)</strong></a>, <a href="https://github.com/RetroGFX/UnofficialOSAddOns"><strong>(aethersx2)</strong></a></td><td rowspan="2">
@@ -549,8 +399,170 @@
 
 ```ps3```</td><td>.ps3 .PS3 .psn .PSN</td><td><a href="https://github.com/RetroGFX/UnofficialOS/wiki/PlayStation-3-RPCS3-Instructions">RPCS3 Guide</a></td>
   </tr>
+</table>
+
+# Portables
+
+<table>
   <tr>
-    <td>Watara</td><td>Watara Supervision</td><td>RA: <a href="https://store.steampowered.com/app/1844930/RetroArch__Potator"><strong>(potator)</strong></a></td><td>
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+
+```roms/bios```; see also 
+
+```game settings, missing bios``` </th>
+  </tr>
+  <tr>
+    <td>Arduino</td><td>Arduboy</td><td>RA: <a href="https://github.com/libretro/arduous"><strong>(arduous)</strong></a></td><td>
+
+```arduboy```</td><td>.hex .HEX</td><td></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Atari</td><td rowspan="2" valign="top">Lynx</td><td>RA: <a href="https://docs.libretro.com/library/handy"><strong>(handy)</strong></a>, <a href="https://docs.libretro.com/library/beetle_lynx">beetle_lynx</a></td><td rowspan="2">
+
+```atarilynx```</td><td rowspan="2">.lnx .LNX .o .O .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/handy/#bios">handy</a>, <a href="https://docs.libretro.com/library/beetle_lynx/#bios">beetle_lynx</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/lynx.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="4" valign="top">Bandai</td><td rowspan="2" valign="top">Wonderswan</td><td>RA: <a href="https://docs.libretro.com/library/beetle_cygne"><strong>(beetle_wswan)</strong></a></td><td rowspan="2">
+
+```wonderswan```</td><td rowspan="2">.ws .WS .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/wswan.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Wonderswan Color</td><td>RA: <a href="https://docs.libretro.com/library/beetle_cygne"><strong>(beetle_wswan)</strong></a></td><td rowspan="2">
+
+```wonderswancolor```</td><td rowspan="2">.wsc .WSC .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/wswan.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="18" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a>, <a href="https://docs.libretro.com/library/melonds_ds/">melonDS-DS</a>, <a href="https://docs.libretro.com/library/desmume/">desmume</a> </td><td rowspan=2>
+
+```nds```</td><td rowspan=2>.nds .NDS .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/melonds/#bios">melonDS</a>, <a href="https://docs.libretro.com/library/desmume/#bios">desmume</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://github.com/Arisotura/melonDS">melonDS</a></td><td><a href="https://melonds.kuribo64.net/faq.php">melonDS</a></td>
+  </tr>
+  <tr>
+    <td>Game and Watch</td><td>RA: <a href="https://docs.libretro.com/library/gw"><strong>(gw)</strong></a></td><td>
+
+```gameandwatch```</td><td>.mgw .MGW .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Game Boy</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
+
+```gb```</td><td rowspan="2">.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Game Boy (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
+
+```gbh```</td><td rowspan="2">.gb .GB .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Game Boy Advance</td><td>RA: <a href="https://docs.libretro.com/library/mgba"><strong>(mgba)</strong></a>, <a href="https://docs.libretro.com/library/gpsp">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://docs.libretro.com/library/vba_next">vba_next</a>, <a href="https://docs.libretro.com/library/beetle_gba">beetle_gba</a></td><td rowspan="2">
+<code>gba</code></td><td rowspan="2" valign="top">.gba .GBA .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/beetle_gba/#bios">beetle_gba</a>, <a href="https://docs.libretro.com/library/gpsp/#bios">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a>, <a href="https://docs.libretro.com/library/vba_next/#bios">vba-next</a></td>
+</tr>
+<tr>
+    <td>SA: <a href="https://github.com/nba-emu/NanoBoyAdvance/">nanoboyadvance</a>, <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gba.html">mednafen</a></td>
+</tr>
+  <tr>
+    <td rowspan="2" valign="top">Game Boy Advance (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/mgba"><strong>(mgba)</strong></a>, <a href="https://docs.libretro.com/library/gpsp">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://docs.libretro.com/library/vba_next">vba_next</a>, <a href="https://docs.libretro.com/library/beetle_gba">beetle_gba</a></td><td rowspan="2">
+
+```gbah```</td><td rowspan="2">.gba .GBA .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/beetle_gba/#bios">beetle_gba</a>, <a href="https://docs.libretro.com/library/gpsp/#bios">gpsp</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a>, <a href="https://docs.libretro.com/library/vba_next/#bios">vba-next</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gba.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Game Boy Color</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
+
+```gbc```</td><td rowspan="2">.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Game Boy Color (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/gambatte"><strong>(gambatte)</strong></a>, <a href="https://docs.libretro.com/library/sameboy">sameboy</a>, <a href="https://docs.libretro.com/library/gearboy">gearboy</a>, <a href="https://docs.libretro.com/library/tgb_dual">tgbdual</a>, <a href="https://docs.libretro.com/library/mgba">mgba</a>, <a href="https://docs.libretro.com/library/vba_m">vbam</a>, <a href="https://github.com/TimOelrichs/doublecherryGB-libretro">doublecherrygb</a></td><td rowspan="2">
+
+```gbch```</td><td rowspan="2">.gb .GB .gbc .GBC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gambatte/#bios">gambatte</a>, <a href="https://docs.libretro.com/library/gearboy/#bios">gearboy</a>, <a href="https://docs.libretro.com/library/sameboy/#bios">sameboy</a>, <a href="https://docs.libretro.com/library/mgba/#bios">mgba</a>, <a href="https://docs.libretro.com/library/vba_m/#bios">vbam</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gb.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td>Pokemon Mini</td><td>RA: <a href="https://docs.libretro.com/library/pokemini"><strong>(pokemini)</strong></a></td><td>
+
+```pokemini```</td><td>.min .MIN .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/pokemini/#bios">pokemini</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Virtual Boy</td><td>RA: <a href="https://docs.libretro.com/library/beetle_vb"><strong>(beetle_vb)</strong></a></td><td rowspan="2">
+
+```virtualboy```</td><td rowspan="2">.vb .VB .vboy .VBOY .bin .BIN .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/vb.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="4" valign="top">Sega</td><td rowspan="2" valign="top">Game Gear</td><td>RA: <a href="https://docs.libretro.com/library/gearsystem"><strong>(gearsystem)</strong></a>, <a href="https://docs.libretro.com/library/genesis_plus_gx">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/picodrive">picodrive</a>, <a href="https://docs.libretro.com/library/smsplus">smsplus</a></td><td rowspan="2">
+
+```gamegear```</td><td rowspan="2">.gg .GG .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gearsystem/#bios">gearsystem</a>, <a href="https://docs.libretro.com/library/genesis_plus_gx/#bios">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/picodrive/#bios">picodrive</a>, <a href="https://docs.libretro.com/library/smsplus/#bios">smsplus</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gg.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Game Gear (Hacks)</td><td>RA: <a href="https://docs.libretro.com/library/gearsystem"><strong>(gearsystem)</strong></a>, <a href="https://docs.libretro.com/library/genesis_plus_gx">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/picodrive">picodrive</a>, <a href="https://docs.libretro.com/library/smsplus">smsplus</a></td><td rowspan="2">
+
+```gamegearh```</td><td rowspan="2">.gg .GG .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/gearsystem/#bios">gearsystem</a>, <a href="https://docs.libretro.com/library/genesis_plus_gx/#bios">genesis_plus_gx</a>, <a href="https://docs.libretro.com/library/picodrive/#bios">picodrive</a>, <a href="https://docs.libretro.com/library/smsplus/#bios">smsplus</a></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/gg.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="4" valign="top">SNK</td><td rowspan="2" valign="top">Neo Geo Pocket</td><td>RA: <a href="https://docs.libretro.com/library/beetle_cygne"><strong>(beetle_ngp)</strong></a>, <a href="https://docs.libretro.com/library/race/">race</a></td><td rowspan="2">
+
+```ngp```</td><td rowspan="2">.ngp .NGP .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/ngp.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">Neo Geo Pocket Color</td><td>RA: <a href="https://docs.libretro.com/library/beetle_cygne"><strong>(beetle_ngp)</strong></a>, <a href="https://docs.libretro.com/library/race/">race</a></td><td rowspan="2">
+
+```ngpc```</td><td rowspan="2">.ngc .NGC .ngpc .NGPC .npc .NPC .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/ngp.html">mednafen</a></td>
+  </tr>
+  <tr>
+    <td rowspan="4" valign="top">Sony</td><td rowspan="2" valign="top">PlayStation Portable</td><td>RA: <a href="https://docs.libretro.com/library/ppsspp"><strong>(ppsspp)</strong></a></td><td rowspan="2">
+
+```psp```</td><td rowspan="2">.elf .ELF .prx .PRX .pbp .PBP .iso .ISO .cso .CSO .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://ppsspp.org">ppsspp</a></td><td></td>
+  </tr>
+  <tr>
+    <td rowspan="2" valign="top">PlayStation Vita</td><td>RA: <a href="https://github.com/Vita3K/Vita3K-libretro">vita3k</a></td><td rowspan="2">
+
+```psvita```</td><td rowspan="2">.vpk .VPK .zip .ZIP .7z .7Z</td><td></td>
+  </tr>
+  <tr>
+    <td>SA: <a href="https://vita3k.org">vita3k</a></td><td></td>
+  </tr>
+  <tr>
+    <td>Watara</td><td>Supervision</td><td>RA: <a href="https://docs.libretro.com/library/potator"><strong>(potator)</strong></a></td><td>
 
 ```supervision```</td><td>.sv .SV .zip .ZIP .7z .7Z</td><td></td>
   </tr>
