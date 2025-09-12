@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th align="left">System</th><th align=## Consolesleft">Manufacturer</th><th align="left">Emulator</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+    <th align="left">System</th><th align=## Consolesleft">Manufacturer</th><th align="left">Emulator/Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
 
 ```roms/bios```; see also 
 
@@ -69,7 +69,7 @@
 
 <table>
   <tr>
-    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Emulator/Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
 
 ```roms/bios```; see also 
 
@@ -405,7 +405,7 @@
 
 <table>
   <tr>
-    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Emulator/Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
 
 ```roms/bios```; see also 
 
@@ -577,7 +577,7 @@
 
 <table>
   <tr>
-    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Emulator/Core</th><th>Rom Folder</th><th align="left">Extensions</th><th align="left">Bios, stored in 
 
 ```roms/bios```; see also 
 
@@ -728,7 +728,7 @@
 
 <table style="vertical-align:top">
   <tr>
-    <th align="left">Game Engine</th><th align="left">Manufacturer</th><th align="left">Core</th><th align="left">Rom Folder</th><th align="left">Extensions</th><th>Game Data</th>
+    <th align="left">Game Engine</th><th align="left">Manufacturer</th><th align="left">Emulator/Core</th><th align="left">Rom Folder</th><th align="left">Extensions</th><th>Game Data</th>
   </tr>
   <tr>
     <td>Build Engine</td><td>3D Realms</td><td>SA: <a href="https://raze.zdoom.org/about"><strong>(raze)</strong></a></td><td>
