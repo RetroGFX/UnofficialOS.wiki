@@ -846,3 +846,33 @@ cat /tmp/cores/yabasanshiro_libretro.info
 
 # Emulation Support Across Devices
 Support for Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available on all devices.  Please see the [emulation virtual package source code](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/virtual/emulators/package.mk) for current availability.
+
+<table>
+  <tr>
+    <th align="left">Manufacturer</th><th align="left">System</th><th align="left">Supported Chipsets</th><th align="left">Emulator/Core</th>
+  </tr>
+  <tr>
+    <td>Microsoft</td><td>Xbox</td><td>AMD64</td><td>xemu</td>
+  </tr>
+  <tr>
+    <td rowspan="3" valign="top">Nintendo</td><td>GameCube</td><td>AMD64, RK3399, RK3588, S922X</td><td>dolphin</td>
+  </tr>
+  <tr>
+    <td>Wii</td><td>AMD64, RK3399, RK3588, S922X</td><td>dolphin</td>
+  </tr>
+  <tr>
+    <td>Wii U</td><td>AMD64</td><td>dolphin</td>
+  </tr>
+  <tr>
+    <td rowspan="4" valign="top">Sony</td><td rowspan="2" valign="top">PlayStation 2</td><td>AMD64</td><td>pcsx2, lrps2, play</td>
+  </tr>
+  <tr>
+    <td>RK3399, RK3588, S922X</td><td>aethersx2</td>
+  </tr>
+  <tr>
+    <td>PlayStation 3</td><td>AMD64</td><td>rpcs3</td>
+  </tr>
+  <tr>
+    <td>PlayStation Vita</td><td>AMD64</td><td>vita3k</td>
+  </tr>
+</table>
