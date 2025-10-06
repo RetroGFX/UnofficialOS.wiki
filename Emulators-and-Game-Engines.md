@@ -14,7 +14,7 @@
 ```arcade```</td><td valign="top">.zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Atomiswave</td><td rowspan="2" valign="top">Sammy</td><td>RA: <a href="https://docs.libretro.com/library/flycast">flycast</a>, <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a></td><td rowspan="2"><code>atomiswave</code></td><td rowspan="2" valign="top">.lst .LST .bin .BIN .dat .DAT .zip .ZIP .7z .7Z</td><td rowspan="2"><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
+    <td rowspan="2" valign="top">Atomiswave</td><td rowspan="2" valign="top">Sammy</td><td>RA: <a href="https://docs.libretro.com/library/flycast">flycast</a>, <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a>, <a href="https://github.com/KMFDManic/morpheuscast_xtreme">morpheuscast_xtreme32</a></td><td rowspan="2"><code>atomiswave</code></td><td rowspan="2" valign="top">.lst .LST .bin .BIN .dat .DAT .zip .ZIP .7z .7Z</td><td rowspan="2"><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://github.com/flyinghead/flycast/">flycast</a></td>
@@ -53,7 +53,7 @@
 ```mame```</td><td valign="top">.7z .7Z .zip .ZIP</td><td><a href="https://docs.libretro.com/library/mame2003_plus/#bios">mame2003 plus</a>, <a href="https://docs.libretro.com/library/mame_2010/#bios">mame2010</a>, <a href="https://docs.libretro.com/library/fbneo/#bios">fbneo</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Naomi</td><td rowspan="2" valign="top">Sega</td><td>RA: <a href="https://docs.libretro.com/library/flycast">flycast</a>, <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a></td><td rowspan="2"><code>naomi</code></td><td rowspan="2" valign="top">.lst .LST .bin .BIN .dat .DAT .zip .ZIP .7z .7Z</td><td rowspan="2"><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
+    <td rowspan="2" valign="top">Naomi</td><td rowspan="2" valign="top">Sega</td><td>RA: <a href="https://docs.libretro.com/library/flycast">flycast</a>, <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a>, <a href="https://github.com/KMFDManic/morpheuscast_xtreme">morpheuscast_xtreme32</a></td><td rowspan="2"><code>naomi</code></td><td rowspan="2" valign="top">.lst .LST .bin .BIN .dat .DAT .zip .ZIP .7z .7Z</td><td rowspan="2"><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://github.com/flyinghead/flycast/">flycast</a></td>
@@ -131,7 +131,7 @@
 ```intellivision```</td><td>.int .INT .bin .BIN .rom .ROM .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/freeintv/#bios">freeintv</a></td>
   </tr>
   <tr>
-    <td>Microsoft</td><td>Xbox <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#retrieving-emulator-and-core-details-for-unofficialos">*</a></td><td>SA: <a href="https://xemu.app/"><strong>(xemu)</strong></a></td><td>
+    <td>Microsoft</td><td>Xbox <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#retrieving-emulator-and-core-details-for-unofficialos">**</a></td><td>SA: <a href="https://xemu.app/"><strong>(xemu)</strong></a></td><td>
 
 ```xbox```</td><td>.iso .ISO</td><td><a href="https://xemu.app/docs/required-files/">xemu</a></td>
   </tr>
@@ -205,7 +205,7 @@
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/nes.html">mednafen</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Game Cube <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">*</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
+    <td rowspan="2" valign="top">Game Cube <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">**</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
 
 ```gamecube```</td><td rowspan=2>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
@@ -221,7 +221,7 @@
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/snes_faust.html">mednafen</a></td>
   </tr>
   <tr>
-    <td rowspan=2 valign="top">Nintendo 64</td><td>RA: <a href="https://github.com/libretro/parallel-n64">parallel_n64</a>, <a href="https://docs.libretro.com/library/mupen64plus">mupen64plus</a>, <a href="https://docs.libretro.com/library/mupen64plus/"><strong>(mupen64plus_next)</strong></a></td><td rowspan=2>
+    <td rowspan=2 valign="top">Nintendo 64</td><td>RA: <a href="https://github.com/libretro/parallel-n64">parallel_n64</a>, <a href="https://docs.libretro.com/library/mupen64plus">mupen64plus</a>, <a href="https://docs.libretro.com/library/mupen64plus/"><strong>(mupen64plus_next)</strong></a>, <a href="https://github.com/KMFDManic/ludicrous-2k22-xtreme-amped">ludicrousn64_xtreme</a>, <a href="https://github.com/KMFDManic/ludicrous-2k22-xtreme-amped">ludicrousn64_xtreme32</a></td><td rowspan=2>
 
 ```n64```</td><td rowspan=2>.z64 .Z64 .n64 .N64 .v64 .V64 .zip .ZIP .7z .7Z</td><td rowspan=2></td>
   </tr>
@@ -274,7 +274,7 @@
 ```satellaview```</td><td>.smc .SMC .fig .FIG .bs .BS .sfc .SFC .bsx .BSX .swc .SWC .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/snes9x/#bios">snes9x</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Wii <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#retrieving-emulator-and-core-details-for-unofficialos">*</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
+    <td rowspan="2" valign="top">Wii <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#retrieving-emulator-and-core-details-for-unofficialos">**</a></td><td>SA: <a href="https://github.com/dolphin-emu/dolphin"><strong>(dolphin sa)</strong></a></td><td rowspan=2>
 
 ```Wii```</td><td rowspan=2>.gcm .GCM .iso .ISO .gcz .GCZ .ciso .CISO .wbfs .WBFS .rvz .RVZ</td><td><a href="https://dolphin-emu.org/docs/faq/">Dolphin faq</a></td>
   </tr>
@@ -282,7 +282,7 @@
     <td>RA: <a href="https://docs.libretro.com/library/dolphin/">dolphin</a></td><td><a href="https://docs.libretro.com/library/dolphin/#bios">dolphin</a></td>
   </tr>
   <tr>
-    <td>Wii U <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#retrieving-emulator-and-core-details-for-unofficialos">*</a></td><td>SA: <a href="https://wiki.cemu.info/wiki/Main_Page"><strong>(cemu)</strong></a></td><td>
+    <td>Wii U <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#retrieving-emulator-and-core-details-for-unofficialos">**</a></td><td>SA: <a href="https://wiki.cemu.info/wiki/Main_Page"><strong>(cemu)</strong></a></td><td>
 
 ```wiiu```</td><td>.wud .WUD .wux .WUX .wua .WUA</td><td></td>
   </tr>
@@ -302,7 +302,7 @@
 ```videopac```</td><td>.bin .BIN .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/o2em/#bios">o2em</a></td>
   </tr>
   <tr>
-    <td rowspan="17" valign="top">Sega</td><td rowspan="2" valign="top">Dreamcast</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a>, <a href="https://docs.libretro.com/library/flycast">flycast</a></td><td rowspan="2">
+    <td rowspan="17" valign="top">Sega</td><td rowspan="2" valign="top">Dreamcast</td><td>RA: <a href="https://docs.libretro.com/library/flycast"><strong>(flycast2021)</strong></a>, <a href="https://docs.libretro.com/library/flycast">flycast</a>, <a href="https://github.com/KMFDManic/morpheuscast_xtreme">morpheuscast_xtreme32</a></td><td rowspan="2">
 <code>dreamcast</code></td><td rowspan="2" valign="top">.cdi .CDI .gdi .GDI .chd .CHD .m3u .M3U</td><td rowspan="2" valign="top"><a href="https://docs.libretro.com/library/flycast/#bios">flycast</a></td>
 </tr>
 <tr>
@@ -387,15 +387,15 @@
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a>, <a href="https://github.com/stenzek/duckstation">duckstation</a></td><td><a href="https://mednafen.github.io/documentation/psx.html">mednafen</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">PlayStation 2 <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">*</a></td><td>SA: <a href="https://github.com/pcsx2/pcsx2"><strong>(pcsx2)</strong></a>, <a href="https://github.com/RetroGFX/UnofficialOSAddOns"><strong>(aethersx2)</strong></a></td><td rowspan="2">
+    <td rowspan="2" valign="top">PlayStation 2 <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">**</a></td><td>SA: <a href="https://github.com/pcsx2/pcsx2"><strong>(pcsx2)</strong></a>, <a href="https://github.com/RetroGFX/UnofficialOSAddOns"><strong>(aethersx2)</strong></a></td><td rowspan="2">
 
 ```ps2```</td><td rowspan="2">.iso .ISO .mdf .MDF .nrg .NRG .bin .BIN .img .IMG .dump .DUMP .gz .GZ .cso .CSO .chd .CHD</td><td><a href="https://pcsx2.net/compat/">Compatability List</a></td>
   </tr>
   <tr>
-    <td>RA: <a href="https://docs.libretro.com/library/pcsx2/">lrps2</a>, <a href="https://docs.libretro.com/library/play/">play!</a></td><td><a href="https://docs.libretro.com/library/pcsx2/#bios">pcsx2</a></td>
+    <td>RA: <a href="https://docs.libretro.com/library/pcsx2/">lrps2</a>, <a href="https://docs.libretro.com/library/play/">play!</a>, <a href="https://github.com/libretro/ps2">ps2</a></td><td><a href="https://docs.libretro.com/library/pcsx2/#bios">pcsx2</a></td>
   </tr>
   <tr>
-    <td>PlayStation 3 <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">*</a></td><td>SA: <a href="https://rpcs3.net/"><strong>(rpcs3)</strong></a></td><td>
+    <td>PlayStation 3 <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">**</a></td><td>SA: <a href="https://rpcs3.net/"><strong>(rpcs3)</strong></a></td><td>
 
 ```ps3```</td><td>.ps3 .PS3 .psn .PSN</td><td><a href="https://github.com/RetroGFX/UnofficialOS/wiki/PlayStation-3-RPCS3-Instructions">RPCS3 Guide</a></td>
   </tr>
@@ -441,7 +441,12 @@
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/wswan.html">mednafen</a></td>
   </tr>
   <tr>
-    <td rowspan="18" valign="top">Nintendo</td><td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a>, <a href="https://docs.libretro.com/library/melonds_ds/">melonDS-DS</a>, <a href="https://docs.libretro.com/library/desmume/">desmume</a> </td><td rowspan=2>
+    <td rowspan="19" valign="top">Nintendo</td><td>3DS <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">**</a></td><td>RA: <a href="https://github.com/wheremyfoodat/Panda3DS">panda3ds</a></td><td>
+
+```3ds```</td><td>.3ds .3DS .3dsx .3DSX .elf .ELF .axf .AXF .cci .CCI .cxi .CXI .app .APP</td><td></td>
+  </tr>
+  <tr>
+    <td rowspan=2 valign="top">DS</td><td>RA: <a href="https://docs.libretro.com/library/melonds/"><strong>(melonDS)</strong></a>, <a href="https://docs.libretro.com/library/melonds_ds/">melonDS-DS</a>, <a href="https://docs.libretro.com/library/desmume/">desmume</a> </td><td rowspan=2>
 
 ```nds```</td><td rowspan=2>.nds .NDS .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/melonds/#bios">melonDS</a>, <a href="https://docs.libretro.com/library/desmume/#bios">desmume</a></td>
   </tr>
@@ -554,7 +559,7 @@
     <td>SA: <a href="https://ppsspp.org">ppsspp</a></td><td></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">PlayStation Vita <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">*</a></td><td>RA: <a href="https://github.com/Vita3K/Vita3K-libretro">vita3k</a></td><td rowspan="2">
+    <td rowspan="2" valign="top">PlayStation Vita <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">**</a></td><td>RA: <a href="https://github.com/Vita3K/Vita3K-libretro">vita3k</a></td><td rowspan="2">
 
 ```psvita```</td><td rowspan="2">.vpk .VPK .zip .ZIP .7z .7Z</td><td></td>
   </tr>
@@ -845,7 +850,7 @@ cat /tmp/cores/yabasanshiro_libretro.info
 ```
 
 # Emulation Support Across Devices
-Support for Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available on all devices.  Please see the table below, or the [emulation virtual package source code](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/virtual/emulators/package.mk) for current availability.
+Support for 3DS, Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available on all devices.  Please see the table below, or the [emulation virtual package source code](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/virtual/emulators/package.mk) for current availability.
 
 <table>
   <tr>
@@ -855,7 +860,10 @@ Support for Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available o
     <td>Microsoft</td><td>Xbox</td><td>AMD64</td><td>xemu</td>
   </tr>
   <tr>
-    <td rowspan="3" valign="top">Nintendo</td><td>GameCube</td><td>AMD64, RK3399, RK3588, S922X</td><td>dolphin</td>
+    <td rowspan="4" valign="top">Nintendo</td><td>3DS</td><td>AMD64, RK3588</td><td>panda3ds</td>
+  </tr>
+  <tr>
+    <td>GameCube</td><td>AMD64, RK3399, RK3588, S922X</td><td>dolphin</td>
   </tr>
   <tr>
     <td>Wii</td><td>AMD64, RK3399, RK3588, S922X</td><td>dolphin</td>
@@ -864,7 +872,7 @@ Support for Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available o
     <td>Wii U</td><td>AMD64</td><td>dolphin</td>
   </tr>
   <tr>
-    <td rowspan="4" valign="top">Sony</td><td rowspan="2" valign="top">PlayStation 2</td><td>AMD64</td><td>pcsx2, lrps2, play</td>
+    <td rowspan="4" valign="top">Sony</td><td rowspan="2" valign="top">PlayStation 2</td><td>AMD64</td><td>pcsx2, lrps2, ps2, play</td>
   </tr>
   <tr>
     <td>RK3399, RK3588, S922X</td><td>aethersx2</td>
