@@ -761,6 +761,11 @@
 
 ```easyrpg```</td><td>.zip .ZIP .easyrpg .EASYRPG .ldb .LDB</td><td><a href="https://itch.io/games/made-with-easyrpg">itch.io games</a></td>
   </tr>
+  <tr>
+    <td>GameTank</td><td>GameTank</td><td>RA: <a href="https://github.com/dwbrite/gametank_libretro"><strong>(gametank)</strong></a>, <a href="https://github.com/dwbrite/gametank_libretro">gametank32</a></td><td>
+
+```gametank```</td><td>.gtr .GTR .zip .ZIP .7z .7Z</td><td><a href="https://gametank.zone/games/">Games</a></td>
+  </tr>
   <tr>  
     <td>J2ME</td><td>Sun Microsystems</td><td>RA: <a href="https://github.com/hex007/freej2me"><strong>(freej2me)</strong></a></td><td>
 
