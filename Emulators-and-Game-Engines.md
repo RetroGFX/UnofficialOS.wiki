@@ -693,9 +693,9 @@
 ```pc98```</td><td>.d98 .zip .98d .fdi .fdd .2hd .tfd .d88 .88d .hdm .xdf .dup .hdi .thd .nhd .hdd .hdn</td><td><a href="https://docs.libretro.com/library/neko_project_ii_kai/#bios">np2kai</a></td>
   </tr>
   <tr>
-    <td>Palm Inc.</td><td>Palm OS</td><td>RA: <a href="https://git.libretro.com/libretro/Mu/"><strong>(mu)</strong></a></td><td>
+    <td>Palm Inc.</td><td>Palm OS</td><td>RA: <a href="https://docs.libretro.com/library/mu/"><strong>(mu)</strong></a></td><td>
 
-```palm```</td><td>.prc .PRC .pqa .PQA .img .IMG .pdb .PDB .zip .ZIP</td><td><a href="https://git.libretro.com/libretro/Mu#files">mu</a></td>
+```palm```</td><td>.prc .PRC .pqa .PQA .img .IMG .pdb .PDB .zip .ZIP</td><td><a href="https://docs.libretro.com/library/mu/#bios">mu</a></td>
   </tr>
   <tr>
     <td>Sega</td><td>SC-3000</td><td>RA: <a href="https://docs.libretro.com/library/bluemsx"><strong>(bluemsx)</strong></a></td><td>

@@ -9,16 +9,17 @@ For **R33S/R35S/R36S** devices, there will be overlays in the [mipi-panel-overla
 3. Boot your device.
 4. After install is complete, press `START` and go to the **SYSTEM SETTINGS** section. Under **HARDWARE/DEVICE**, flip the switch that says `Device is R35S/R36S`. (Without this option, the R33S .dtb will be loaded by default, and the sticks will have issues.) UnofficialOS will reboot with the right .dtb loaded from that point on, and OTA updates will work correctly.  
 
-## Kinhank K36/Xifan MyMini, XF35H, XF40H/Clone Devices
+## Kinhank K36/Xifan MyMini, XF35H, XF40H/R36 Ultra/Clone Devices
 
-For these devices an edit of the boot.ini file is required before first boot. **Please be aware that the boot.ini WILL GET RESET on update if you do not flip the device switch for the unit you are using.** Also, these units have a tool that will create the needed overlay for your device. This overlay will handle the panel, audio, and analog sticks. NOTE: **IF YOUR DEVICE IS A MY MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini). **IF YOUR DEVICE IS AN A10 MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini). **Units with LED sticks MUST set the proper device in the boot.ini for the LED options to be available in EmulationStation.** 
+For these devices an edit of the boot.ini file is required before first boot. **Please be aware that the boot.ini WILL GET RESET on update if you do not flip the device switch for the unit you are using.** Also, these units have a tool that will create the needed overlay for your device. This overlay will handle the panel, audio, and analog sticks. NOTE: **IF YOUR DEVICE IS A MY MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini), or select the My Mini joystick option on the webtool. **IF YOUR DEVICE IS AN A10 MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini). **Units with LED sticks MUST set the proper device in the boot.ini for the LED options to be available in EmulationStation.** 
 
 Right now the following units have specific DTBs (more will be added):
 
 1. Kinhank K36
 2. Xifan MyMini
 3. Xifan XF35H / XF40H
-4. **All other units use the clone DTB**
+4. Game Console R36 Ultra
+5. **All other units use the clone DTB**
 
 ### Editing the boot.ini
 
@@ -32,6 +33,7 @@ if test ${hwrev} = 'g350'; then
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-kinhank-k36.dtb
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-mymini.dtb
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-xf35-40h.dtb
+#  load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r36-ultra.dtb
 elif test ${hwrev} = 'r33s'; then
   load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r33s.dtb
 elif test ${hwrev} = 'xumini'; then
@@ -46,6 +48,7 @@ if test ${hwrev} = 'g350'; then
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-kinhank-k36.dtb
   load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-mymini.dtb
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-xf35-40h.dtb
+#  load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r36-ultra.dtb
 elif test ${hwrev} = 'r33s'; then
   load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r33s.dtb
 elif test ${hwrev} = 'xumini'; then
@@ -80,6 +83,6 @@ The solution to this is described below. I suggest having the 2 inverted and uni
 
 1. Batman clones (T16Max, S600, H50Pro)
 2. R36S clone
-3. R36 Ultra
+3. R36 Ultra (New added support with seperate dtb should fix this, this is only required if using the clone dtb)
 
 There may be more, but these are the known devices so far.
