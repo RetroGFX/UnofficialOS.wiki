@@ -855,7 +855,7 @@ cat /tmp/cores/yabasanshiro_libretro.info
 ```
 
 # Emulation Support Across Devices
-Support for 3DS, Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available on all devices.  Please see the table below, or the [emulation virtual package source code](https://github.com/RetroGFX/UnofficialOS/blob/main/packages/virtual/emulators/package.mk) for current availability.
+Support for 3DS, Game Cube, Wii, Wii U, PS2, PS3, PS Vita and Xbox is not available on all devices.  Please see the table below, or the [Per Device Documentation](https://github.com/RetroGFX/UnofficialOS/tree/main/documentation/PER_DEVICE_DOCUMENTATION) for current availability.
 
 <table>
   <tr>
