@@ -13,6 +13,10 @@ For **R33S/R35S/R36S** devices, there will be overlays in the [mipi-panel-overla
 
 For these devices an edit of the boot.ini file is required before first boot. **Please be aware that the boot.ini WILL GET RESET on update if you do not flip the device switch for the unit you are using.** Also, these units have a tool that will create the needed overlay for your device. This overlay will handle the panel, audio, and analog sticks. NOTE: **IF YOUR DEVICE IS A MY MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini), or select the My Mini joystick option on the webtool. **IF YOUR DEVICE IS AN A10 MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini). **Units with LED sticks MUST set the proper device in the boot.ini for the LED options to be available in EmulationStation.** 
 
+### R36 Ultra Bug Fix
+
+I apologize to the users of the Ultra, there was a tiny bug in the current stable [20251215](https://github.com/RetroGFX/UnofficialOS/releases/tag/20251215) that stopped the device switches from showing in EmulationStation, which will break ota updates on this unit. [This file](https://github.com/RetroGFX/UnofficialOS/releases/download/20251215/device.name) can be downloaded and placed in the root on the partition where the boot.ini is, the overlay folder etc. Make sure its placed where the boot.ini, dtb files are and not in the overlays folder. With this file, ota updates will succeed, and the switch can be flipped next update. Thanks, and sorry for the inconvenience. As I don't have a unit to test, I missed this. The rest of the instructions below still apply to the R36 Ultra, with the exception of the very last step since the switch isn't visible at the moment.
+
 Right now the following units have specific DTBs (more will be added):
 
 1. Kinhank K36
