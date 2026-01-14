@@ -1,27 +1,97 @@
 # Game Engine Launch Files
-Game engines such as Build Engine, GZDoom, LZDoom, ScummVM and ECWolf use launch files for launching the game with the specified files and mods. Most are configurable to enable different configurations of game files and mods per game.
-> Note: the extensions for game engine launch files are case-sensitive, so make sure the launch extensions `.build`, `.doom`, `.scummvm` and `.ecwolf` are lower case, and make sure any references to game files match the case of the game files exactly (e.g. if the game file is `DOOM.WAD` then trying to launch it as `doom.wad` won't work).
-
-## Build Engine
-
-### .build files
-
-These files must be created for each build engine game that will be launched with raze. The file contains a `PATH` variable and an optional `GRP` variable. The `PATH` variable points to the subfolder containing the game's **GRP** file. The optional `GRP` variable is used to identify the specific **GRP** file to load for games with multiple **GRP** files.
-
-Example: `/storage/roms/build/shadow warrior.build` contains
-```
-PATH=sw
-GRP=SW.GRP
--- end --
-```
-where the Shadow Warrior games files are stored in subfolder `sw`, i.e. `/storage/roms/build/sw/`
-> Note: don't leave any space between `GRP` or `PATH` and `=` and enclose filenames containing spaces with "quotes"
-
-> Note: add `-- end --` to the end of the file if it contains multiple lines
+Game engines such as id Tech Software, GZDoom, Pico8, and ScummVM use launch files for launching the game with the specified files and mods. Most are configurable to enable different configurations of game files and mods per game.
+> Note: the extensions for game engine launch files are case-sensitive, so make sure the launch extensions (`.doom`, `.scummvm`, etc) are lower case, and make sure any references to game files match the case of the game files exactly (e.g. if the game file is `DOOM.WAD` then trying to launch it as `doom.wad` won't work).
 
 ##
 
-## Doom
+## id Tech Software
+
+This covers id Software games, namely Doom, Quake and Wolfenstein 3D engines.
+
+### Game folders
+
+Running the scrpt in `Tools` -> `Scan id Tech Files` before adding game files will create the following folder structure:
+```
+/storage/roms/idtech
+├── doom
+│   ├── doom
+│   ├── doom2
+│   ├── doomu
+│   ├── plutonia
+│   ├── sigil
+│   ├── sigil2
+│   ├── tnt
+├── doom3
+│   ├── base
+│   ├── d3xp
+├── quake
+│   ├── dopa
+│   ├── hipnotic
+│   ├── id1
+│   └── rogue
+│   ├── malice
+├── quake2
+│   ├── baseq2
+│   ├── rogue
+│   ├── xatrix
+│   └── zaero
+├── quake3
+│   ├── baseq3
+└── wolf3d
+    ├── sod
+    └── wolf3d
+```
+### Adding Game Files
+
+Following the above folder structure, these are the required files and naming for the scan script to populate. Be aware these aren't always the only files required for the emulator/core to run the game.
+
+| Game | Folder | Game Files |
+| --- | --- | --- |
+| Doom | doom | doom.wad |
+| Doom 2 | doom2 | doom2.wad | 
+| The Ultimate Doom | doomu | doomu.wad |
+| The Plutonia Experiment | plutonia | plutonia.wad |
+| SIGIL | sigil | sigil.wad |
+| SIGIL II | sigil2 | sigil2.wad |
+| TNT Evilution | tnt | tnt.wad |
+| Doom 3 | base | pak000.pk4 |
+| Doom 3 - Resurrection of Evil | d3xp | pak000.pk4 |
+| Quake | id1 | pak0.pak |
+| Quake - Scourge of Armagon | hipnotic | pak0.pak |
+| Quake - Dissolution of Eternity | rogue | pak0.pak |
+| Quake - Dimension of the Past | dopa | pak0.pak |
+| Malice | malice | pak0.pak |
+| Quake 2 | baseq2 | pak0.pak |
+| Quake 2 - The Reckoning | xatrix | pak0.pak |
+| Quake 2 - Ground Zero | rogue | pak0.pak |
+| Quake 2 - Zaero | zaero | pak0.pak |
+| Quake 3 | baseq3 | pak0.pk3 |
+| Wolfenstein 3D | wolf3d | vswap.wl6 |
+| Wolfenstein 3D - Spear of Destiny | sod | vswap.sod |
+
+### Launcher scripts
+
+Run `Tools` -> `Scan id Tech Files` to create launch scripts, and EmulationStation should restart automatically and populate the gamelists. If you don't see the id Tech system in ES, then rescan gamelists, restart EmulationStation, or reboot the unit. This can be re-run at any time should you add additional game files.
+
+### Emulators/Cores
+
+| Name | Documentation |
+| --- | --- |
+| prboom | [docs.libretro.com/library/prboom](https://docs.libretro.com/library/prboom) |
+| boom3<br/>boom3_xp | [docs.libretro.com/library/boom3](https://docs.libretro.com/library/boom3) |
+| tyrquake | [docs.libretro.com/library/tyrquake](https://docs.libretro.com/library/tyrquake) |
+| vitaquake2<br/>vitaquake2-xatrix<br/>vitaquake2-rogue<br/>vitaquake2-zaero | None available |
+| ecwolf | [docs.libretro.com/library/ecwolf](https://docs.libretro.com/library/ecwolf) |
+
+### NOTE
+
+Doom3 and Quake3 are only for x86-64 based devices.
+
+Doom ShareWare will be preinstalled after running `Tools` -> `Scan id Tech Files`.
+
+##
+
+## GZDoom
 
 GZDoom will detect the analog stick automatically, this makes menus navigatable. UnofficialOS does not provide any controls mapping for GZDoom, as there is no obvious default mapping as with console emulators. Users have to map their own preferred controls.
  

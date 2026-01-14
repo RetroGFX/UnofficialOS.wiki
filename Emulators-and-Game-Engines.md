@@ -736,9 +736,9 @@
     <th align="left">Game Engine</th><th align="left">Manufacturer</th><th align="left">Emulator/Core</th><th align="left">Rom Folder</th><th align="left">Extensions</th><th>Game Data</th>
   </tr>
   <tr>
-    <td>Build Engine</td><td>3D Realms</td><td>SA: <a href="https://raze.zdoom.org/about"><strong>(raze)</strong></a></td><td>
+    <td>BBC Micro</td><td>Acorn</td><td>RA: <a href="https://docs.libretro.com/library/b2/"><strong>(b2)</strong></a></td><td>
 
-```build```</td><td>[.build](https://github.com/RetroGFX/UnofficialOS/wiki/UnofficialOS-Game-Engines-and-Associated-Launch-Files#build-files)</td><td><a href="https://zdoom.org/wiki/Raze#Supported_games">Supported games</a></td>
+```bbcmicro```</td><td>.ssd .SSD .dsd .DSD</td><td><a href="https://www.bbcmicro.co.uk/">Game Archive</a></td>
   </tr>
   <tr>
     <td>CHIP-8/XO-CHIP/S-CHIP</td><td>CHIP</td><td>RA: <a href="https://docs.libretro.com/library/jaxe/"><strong>(jaxe)</strong></a></td><td>
@@ -746,7 +746,7 @@
 ```chip-8```</td><td>.ch8 .CH8 .sc8 .SC8 .xo8 .XO8</td><td></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Doom</td><td rowspan="2" valign="top">id Software</td><td>SA: <a href="https://github.com/coelckers/gzdoom"><strong>(gzdoom)</strong></a></td><td rowspan="2"><code>doom</code></td><td><a href="https://github.com/RetroGFX/UnofficialOS/wiki/UnofficialOS-Game-Engines-and-Associated-Launch-Files#doom-files">.doom</a></td><td><a href="https://zdoom.org/wiki/IWAD">IWAD</a></td>
+    <td rowspan="2" valign="top">Doom</td><td rowspan="2" valign="top">id Software</td><td>SA: <a href="https://github.com/coelckers/gzdoom"><strong>(gzdoom)</strong></a></td><td rowspan="2"><code>doom</code></td><td><a href="https://github.com/RetroGFX/UnofficialOS/wiki/Game-Engines-and-Launch-Files#gzdoom">.doom</a></td><td><a href="https://zdoom.org/wiki/IWAD">IWAD</a></td>
   </tr>
   <tr>
     <td>RA: <a href="https://docs.libretro.com/library/prboom/">prboom</a></td><td>.wad .WAD .iwad .IWAD</td><td><a href="https://docs.libretro.com/library/prboom/#bios">prboom</a></td>
@@ -767,9 +767,9 @@
 ```gametank```</td><td>.gtr .GTR .zip .ZIP .7z .7Z</td><td><a href="https://gametank.zone/games/">Games</a></td>
   </tr>
   <tr>  
-    <td>J2ME</td><td>Sun Microsystems</td><td>RA: <a href="https://github.com/hex007/freej2me"><strong>(freej2me)</strong></a></td><td>
+    <td>J2ME</td><td>Sun Microsystems</td><td>RA: <a href="https://github.com/TASEmulators/freej2me-plus"><strong>(freej2me)</strong></a></td><td>
 
-```j2me```</td><td>.jar .JAR</td><td><a href="https://github.com/hex007/freej2me/wiki">Game list</a></td>
+```j2me```</td><td>.jar .JAR</td><td><a href="https://tasemulators.github.io/freej2me-plus/">Game list</a></td>
   </tr>
   <tr>
     <td>OpenBOR</td><td>Various</td><td>SA: <a href="https://github.com/DCurrent/openbor"><strong>(openbor)</strong></a></td><td>
@@ -805,7 +805,7 @@
   <tr>
     <td rowspan=2>ScummVM</td><td rowspan=2>Various</td><td>RA: <a href="https://docs.libretro.com/library/scummvm/">scummvm</a></td><td rowspan=2>
 
-```scummvm```</td><td rowspan=2>.sh .SH .svm .SVM [.scummvm](https://github.com/RetroGFX/UnofficialOS/wiki/UnofficialOS-Game-Engines-and-Associated-Launch-Files#scummvm-files)</td><td rowspan=2><a href="https://www.scummvm.org/compatibility/">Compatibility</a></td>
+```scummvm```</td><td rowspan=2>.sh .SH .svm .SVM [.scummvm](https://github.com/RetroGFX/UnofficialOS/wiki/Game-Engines-and-Launch-Files#scummvm)</td><td rowspan=2><a href="https://www.scummvm.org/compatibility/">Compatibility</a></td>
   </tr>
   <tr>
     <td>SA: <a href="https://www.scummvm.org/"><strong>(scummvm)</strong></a></td>

@@ -1,5 +1,35 @@
 # Instructions For GameConsole and Clone Units
 
+## Identifying Real vs Clone R36S Devices
+
+There is a few different methods to figure out if your unit is real or a clone. This is important due to the fact that the overlays used for UnofficialOS are different. The first is by comparing your unit to the ones listed in the [R36S Handheld Wiki](https://handhelds.wiki/R36S_Handheld_Wiki). You are looking at things like single vs dual ram chips, specific board revisions, stock operating system, etc. Information on the real R36S units can be found [here](https://handhelds.wiki/R36S_Overview), and the Clone R36S units [here](https://handhelds.wiki/R36S_Clones).
+
+The second way, and the way used by UnofficialOS to identify devices for the multiboot image, is by dumping adc values. This way is fool-proof, as clones identify in one range of values, and the real R36S units in another range. Here's how you get those values:
+
+1. SSH into your device. 
+2. Run the following command to get a dump of the adc values.
+``` bash linenums="1"
+for RAW in $(find /sys/devices/platform/ -name "in_*_raw" | sort); do echo ${RAW}; cat ${RAW}; done
+```
+3. This will give you an output that looks similar to this.
+``` bash linenums="1"
+/sys/devices/platform/ff288000.saradc/iio:device0/in_voltage0_raw
+517
+/sys/devices/platform/ff288000.saradc/iio:device0/in_voltage1_raw
+498
+/sys/devices/platform/ff288000.saradc/iio:device0/in_voltage2_raw
+1020
+/sys/devices/platform/ff288000.saradc/iio:device0/in_voltage3_raw
+453
+/sys/devices/platform/ff288000.saradc/iio:device0/in_voltage4_raw
+457
+/sys/devices/platform/ff288000.saradc/iio:device0/in_voltage5_raw
+454
+```
+4. You want to look at the output for `voltage0`. 
+5. If `voltage0` is within the range of `140-190` the device is **REAL**, follow [these instructions](https://github.com/RetroGFX/UnofficialOS/wiki/Clone-and-R3xS-Instructions#gameconsole-r33sr35sr36s).
+6. If `voltage0` is within the range of `490-540` the device is a **CLONE**, follow [these instructions](https://github.com/RetroGFX/UnofficialOS/wiki/Clone-and-R3xS-Instructions#kinhank-k36xifan-mymini-xf35h-xf40hr36-ultraclone-devices).
+
 ## GameConsole R33S/R35S/R36S
 
 For **R33S/R35S/R36S** devices, there will be overlays in the [mipi-panel-overlays](https://github.com/RetroGFX/mipi-panel-overlays) repo. These units are pretty straight forward. NOTE: If your joysticks do not work once the device starts, the toggle must be flipped in the ES settings for R36S.
@@ -12,10 +42,6 @@ For **R33S/R35S/R36S** devices, there will be overlays in the [mipi-panel-overla
 ## Kinhank K36/Xifan MyMini, XF35H, XF40H/R36 Ultra/Clone Devices
 
 For these devices an edit of the boot.ini file is required before first boot. **Please be aware that the boot.ini WILL GET RESET on update if you do not flip the device switch for the unit you are using.** Also, these units have a tool that will create the needed overlay for your device. This overlay will handle the panel, audio, and analog sticks. NOTE: **IF YOUR DEVICE IS A MY MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini), or select the My Mini joystick option on the webtool. **IF YOUR DEVICE IS AN A10 MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini). **Units with LED sticks MUST set the proper device in the boot.ini for the LED options to be available in EmulationStation.** 
-
-### *R36 Ultra Bug Fix*
-
-I apologize to the users of the Ultra, there was a tiny bug in the current stable [20251215](https://github.com/RetroGFX/UnofficialOS/releases/tag/20251215) that stopped the device switches from showing in EmulationStation, which will break ota updates on this unit. [This file](https://github.com/RetroGFX/UnofficialOS/releases/download/20251215/device.name) can be downloaded and placed in the root of the partition where the boot.ini is, the overlay folder etc. Make sure its placed where the boot.ini, dtb files are and not in the overlays folder. With this file, ota updates will succeed, and the switch can be flipped next update. Thanks, and sorry for the inconvenience. As I don't have a unit to test, I missed this. The rest of the instructions below still apply to the R36 Ultra, with the exception of the very last step since the switch isn't visible at the moment.
 
 Right now the following units have specific DTBs (more will be added):
 
