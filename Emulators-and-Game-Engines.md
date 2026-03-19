@@ -457,7 +457,7 @@
     <td>SA: <a href="https://mednafen.github.io/">mednafen</a></td><td><a href="https://mednafen.github.io/documentation/wswan.html">mednafen</a></td>
   </tr>
   <tr>
-    <td rowspan="21" valign="top">Nintendo</td><td>3DS <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">**</a></td><td>RA: <a href="https://github.com/wheremyfoodat/Panda3DS">panda3ds</a></td><td>
+    <td rowspan="21" valign="top">Nintendo</td><td>3DS <a href="https://github.com/RetroGFX/UnofficialOS/wiki/Emulators-and-Game-Engines#emulation-support-across-devices">**</a></td><td>RA: <a href="https://github.com/azahar-emu/azahar"><strong>(azahar)</strong></a>, <a href="https://github.com/wheremyfoodat/Panda3DS">panda3ds</a></td><td>
 
 ```3ds```</td><td>.3ds .3DS .3dsx .3DSX .elf .ELF .axf .AXF .cci .CCI .cxi .CXI .app .APP</td><td></td>
   </tr>
@@ -889,7 +889,7 @@ Support for 3DS, GameCube, Wii, WiiWare, Wii U, PS2, PS3, PS Vita and Xbox is no
     <td>Microsoft</td><td>Xbox</td><td>AMD64</td><td>xemu</td>
   </tr>
   <tr>
-    <td rowspan="5" valign="top">Nintendo</td><td>3DS</td><td>AMD64, RK3588</td><td>panda3ds</td>
+    <td rowspan="5" valign="top">Nintendo</td><td>3DS</td><td>AMD64, S922X, RK3588</td><td>azahar, panda3ds</td>
   </tr>
   <tr>
     <td>GameCube</td><td>AMD64, RK3399, RK3566, RK3588, S922X</td><td>dolphin</td>
