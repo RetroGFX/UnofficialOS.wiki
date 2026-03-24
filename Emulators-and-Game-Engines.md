@@ -814,17 +814,17 @@
   <tr>
     <td>Quake</td><td>id Software</td><td>RA: <a href="https://docs.libretro.com/library/tyrquake"><strong>(tyrquake)</strong></a></td><td>
 
-```idtech```</td><td>.pak</td><td><a href=https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks>.pak</a></td>
+```idtech```</td><td>.pak .PAK</td><td><a href=https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks>.pak</a></td>
   </tr>
   <tr>
     <td>Quake2</td><td>id Software</td><td>RA: <a href="https://github.com/libretro/vitaquake2"><strong>(vitaquake2)</strong></a></td><td>
 
-```idtech```</td><td>.pak</td><td><a href=https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks>.pak</a></td>
+```idtech```</td><td>.pak .PAK</td><td><a href=https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks>.pak</a></td>
   </tr>
   <tr>
     <td>Quake3</td><td>id Software</td><td>RA: <a href="https://github.com/libretro/vitaquake3"><strong>(vitaquake3)</strong></a></td><td>
 
-```idtech```</td><td>.pak</td><td><a href=https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks>.pak</a></td>
+```idtech```</td><td>.pak .PAK</td><td><a href=https://docs.libretro.com/library/tyrquake/#loading-quake-and-expansion-paks>.pak</a></td>
   </tr>
   <tr>
     <td rowspan=2>ScummVM</td><td rowspan=2>Various</td><td>RA: <a href="https://docs.libretro.com/library/scummvm/">scummvm</a></td><td rowspan=2>
