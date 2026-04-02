@@ -6,7 +6,7 @@
 ---
 
 ### Contribute
-* [Building](Building)
+* [Build](Building)
 * [Modify](Modify)
 * [Contribute](Contribute)
 
