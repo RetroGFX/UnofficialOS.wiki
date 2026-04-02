@@ -2,7 +2,6 @@
 * [Home](Home)
 * [FAQs](Frequently-Asked-Questions)
 * [Donate](Donate)
-* [Clone and R3xS Instructions](Clone-and-R3xS-Instructions)
 
 ---
 
@@ -22,6 +21,15 @@
 
 ---
 
+### Systems and Emulators
+* [Emulators and Game Engines](Emulators-and-Game-Engines)
+* [Game Engines and Launch Files](Game-Engines-and-Launch-Files)
+* [Hotkeys and Button Codes](Hotkeys-and-Button-Codes)
+* [PlayStation 3 RPCS3 Instructions](PlayStation-3-RPCS3-Instructions)
+* [Moonlight Game Streaming](Moonlight-Game-Streaming)
+
+---
+
 ### Configure
 * [Themes](Themes)
 * [Scraper](Scraper)
@@ -35,9 +43,6 @@
 
 ---
 
-### Systems and Emulators
-* [Emulators and Game Engines](Emulators-and-Game-Engines)
-* [Game Engines and Launch Files](Game-Engines-and-Launch-Files)
-* [Hotkeys and Button Codes](Hotkeys-and-Button-Codes)
-* [PlayStation 3 RPCS3 Instructions](PlayStation-3-RPCS3-Instructions)
-* [Moonlight Game Streaming](Moonlight-Game-Streaming)
+### R36S And Clone Units
+* [Instructions](Clone-and-R3xS-Instructions)
+
