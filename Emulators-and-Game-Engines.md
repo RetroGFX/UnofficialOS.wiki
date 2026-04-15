@@ -951,7 +951,7 @@ Support for 3DS, GameCube, Wii, WiiWare, Wii U, PS2, PS3, PS Vita and Xbox is no
     <td>Microsoft</td><td>Xbox</td><td>AMD64</td><td>xemu</td>
   </tr>
   <tr>
-    <td rowspan="5" valign="top">Nintendo</td><td rowspan="2" valign="top">3DS</td><td>AMD64, S922X</td><td>azahar, panda3ds</td>
+    <td rowspan="6" valign="top">Nintendo</td><td rowspan="2" valign="top">3DS</td><td>AMD64, S922X</td><td>azahar, panda3ds</td>
   </tr>
   <tr>
   <td>RK3588</td><td>panda3ds</td>
