@@ -26,6 +26,7 @@
 * [Game Engines and Launch Files](Game-Engines-and-Launch-Files)
 * [Hotkeys and Button Codes](Hotkeys-and-Button-Codes)
 * [PlayStation 3 RPCS3 Instructions](PlayStation-3-RPCS3-Instructions)
+* [PlayStation Vita Vita3K Instructions](PlayStation-Vita-Vita3K-Instructions)
 * [Moonlight Game Streaming](Moonlight-Game-Streaming)
 
 ---
