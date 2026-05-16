@@ -91,12 +91,12 @@
 ```atari7800```</td><td>.a78 .A78 .bin .BIN .zip .ZIP .7z .7Z</td><td><a href="https://docs.libretro.com/library/prosystem/#bios">prosystem</a></td>
   </tr>
   <tr>
-    <td rowspan="2" valign="top">Jaguar</td><td>RA: <a href="https://docs.libretro.com/library/virtual_jaguar/"><strong>(virtual jaguar)</strong></a></td><td rowspan="2">
+    <td rowspan=2 valign="top">Jaguar</td><td>RA: <a href="https://docs.libretro.com/library/virtual_jaguar/"><strong>(virtual jaguar)</strong></a></td><td rowspan=2>
 
-```atarijaguar```</td><td rowspan="2">.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td></td>
+```atarijaguar```</td><td rowspan=2>.j64 .J64 .jag .JAG .rom .ROM .abs .ABS .cof .COF .bin .BIN .prg .PRG</td><td rowspan=2></td>
   </tr>
   <tr>
-    <td>SA: <a href="https://www.richwhitehouse.com/jaguar/">bigpemu</a></td><td><a href="https://www.richwhitehouse.com/jaguar/index.php?content=userman">bigpemu</a></td>
+    <td>SA: <a href="https://www.richwhitehouse.com/jaguar/index.php?content=userman">bigpemu</a></td>
   </tr>
   <tr>
     <td>Bandai</td><td>SuFami Turbo</td><td>RA: <a href="https://docs.libretro.com/library/snes9x"><strong>(snes9x)</strong></a></td><td>
