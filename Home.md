@@ -14,6 +14,7 @@ UnofficialOS supports a variety of ARM and Intel/AMD based devices<sup>1</sup>.
 |Anbernic|RG353V/VS|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 |Anbernic|RG503|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 |Anbernic|RG552|Rockchip RK3399 (ARM)|Mainline Linux|Panfrost|Weston + EmulationStation|
+|Anbernic|RG ARC-S/D|Rockchip RK3566 (ARM)|Rockchip BSP 4.19|Mali|KMS/DRM + EmulationStation|
 |Anbernic|Win600|AMD Athlon Silver 3050e (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|
 |AOKZOE|A1 Pro|AMD 7840u (x86_64)|Mainline Linux|Radeonsi|Weston + Emulation Station|
 |Atari|VCS|AMD Ryzen R1606G (x86_64)|Mainline Linux|Radeonsi|Weston + EmulationStation|

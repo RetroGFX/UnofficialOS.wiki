@@ -39,9 +39,9 @@ For **R33S/R35S/R36S, R36 Plus and R46H/R45H/R40XX/R40XX Pro Max** devices, ther
 3. Boot your device.
 4. After install is complete, press `START` and go to the **SYSTEM SETTINGS** section. Under **HARDWARE/DEVICE**, flip the switch that says `Device is R35S/R36S`. (Without this option, the R33S .dtb will be loaded by default, and the sticks will have issues.) UnofficialOS will reboot with the right .dtb loaded from that point on, and OTA updates will work correctly.  
 
-## Kinhank K36/Xifan MyMini, XF35H, XF40H/R36 Ultra/Clone Devices
+## Kinhank K36/Xifan MyMini, XF35H, XF40H/R36 Ultra/R36T(Max)/Clone Devices
 
-For these devices an edit of the boot.ini file is required before first boot. **Please be aware that the boot.ini WILL GET RESET on update if you do not flip the device switch for the unit you are using.** Also, these units have a tool that will create the needed overlay for your device. This overlay will handle the panel, audio, and analog sticks. NOTE: **IF YOUR DEVICE IS A MY MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini), or select the My Mini joystick option on the webtool. **IF YOUR DEVICE IS AN A10 MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini). **Units with LED sticks MUST set the proper device in the boot.ini for the LED options to be available in EmulationStation.** 
+For these devices an edit of the boot.ini file is required before first boot. **Please be aware that the boot.ini WILL GET RESET on update if you do not flip the device switch for the unit you are using.** Also, these units have a tool that will create the needed overlay for your device. This overlay will handle the panel, audio, and analog sticks. NOTE: **IF YOUR DEVICE IS A MY MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini), or select the My Mini joystick option on the webtool. **IF YOUR DEVICE IS AN A10 MINI** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini). **IF YOUR DEVICE IS AN R36T/Max** you can download the needed [mipi-panel.dtbo here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/R36T-R36T%20Max). **Units with LED sticks MUST set the proper device in the boot.ini for the LED options to be available in EmulationStation.** 
 
 Right now the following units have specific DTBs (more will be added):
 
@@ -49,7 +49,8 @@ Right now the following units have specific DTBs (more will be added):
 2. Xifan MyMini
 3. Xifan XF35H / XF40H
 4. Game Console R36 Ultra
-5. **All other units use the clone DTB**
+5. AISLPC R36T / R36T Max
+6. **All other units use the clone DTB**
 
 ### Editing the boot.ini
 
@@ -64,6 +65,7 @@ if test ${hwrev} = 'g350'; then
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-mymini.dtb
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-xf35-40h.dtb
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r36-ultra.dtb
+#  load mmc 1:1 ${dtb_loadaddr} rk3326-aislpc-r36t-max.dtb
 elif test ${hwrev} = 'r33s'; then
   load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r33s.dtb
 elif test ${hwrev} = 'xumini'; then
@@ -79,6 +81,7 @@ if test ${hwrev} = 'g350'; then
   load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-mymini.dtb
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-xifan-xf35-40h.dtb
 #  load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r36-ultra.dtb
+#  load mmc 1:1 ${dtb_loadaddr} rk3326-aislpc-r36t-max.dtb
 elif test ${hwrev} = 'r33s'; then
   load mmc 1:1 ${dtb_loadaddr} rk3326-gameconsole-r33s.dtb
 elif test ${hwrev} = 'xumini'; then
@@ -90,7 +93,7 @@ fi
 ### Overlay Setup
 
 1. Go to the [UnofficialOS webtool](https://overlays.unofficialos.org/) and upload your stock dtb. That's the dtb that came with the original OS when you first bought the unit. It'll be on your stock SD card, and you can plug that into your computer.
-2. Use the checkboxes for audio, sticks and rotation if needed. You will have to test with a normal overlay first to know if these steps are needed or not ([MyMini overlay can be found here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini), and the [A10-Mini overlays can be found here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini)).
+2. Use the checkboxes for audio, sticks and rotation if needed. You will have to test with a normal overlay first to know if these steps are needed or not ([MyMini overlay can be found here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/My-Mini), [R36T/Max overlays can be found here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/R36T-R36T%20Max), and the [A10-Mini overlays can be found here](https://github.com/RetroGFX/mipi-panel-overlays/tree/main/A10-Mini)).
 3. The webtool takes in that stock dtb file and will generate an overlay.
 4. On your SD card, go to the `UNOFFICIALOS` partition and create a folder called `overlays` and place the mipi-panel.dtbo in the overlays folder.
 5. Boot your device.
